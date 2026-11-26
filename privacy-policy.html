@@ -311,7 +311,7 @@
     <!-- Main Content -->
     <div class="container">
         <div class="card">
-            <p class="last-updated" data-i18n="lastUpdated">עודכן לאחרונה: 26 בדצמבר 2025 | Last Updated: December 26, 2025</p>
+            <p class="last-updated" data-i18n="lastUpdated">עודכן לאחרונה: 25 בנובמבר 2026 | Last Updated: November 25, 2026</p>
 
             <!-- Introduction -->
             <div class="section">
@@ -333,8 +333,8 @@
                 </p>
                 <ul>
                     <li data-i18n="collectItem1"><strong>תאריך פטירה:</strong> התאריך העברי של פטירת ההורה</li>
-                    <li data-i18n="collectItem2"><strong>קשרי משפחה:</strong> האם זה אב או אם</li>
-                    <li data-i18n="collectItem3"><strong>מיקום:</strong> בחירה בין ארץ ישראל או חו"ל</li>
+                    <li data-i18n="collectItem2"><strong>מקום:</strong> ישראל או חו"ל, לפי בחירתך</li>
+                    <li data-i18n="collectItem3"><strong>מיקום המכשיר (רק אם אישרת):</strong> משמש בזיכרון בלבד כדי לחשב את שעת השקיעה ולזהות אם אתה בישראל. אינו נשמר ואינו נשלח לשום מקום</li>
                     <li data-i18n="collectItem4"><strong>העדפת חזן:</strong> האם עומדים חזן או רק אומרים קדיש</li>
                 </ul>
                 <div class="highlight-box">
@@ -355,6 +355,7 @@
                     <li data-i18n="useItem2">חישוב מספר הקדישים הנדרש לכל יום</li>
                     <li data-i18n="useItem3">הצגת מידע על סוגי ימים (שבת, חגים, צומות וכו')</li>
                     <li data-i18n="useItem4">מתן סטטיסטיקות והתקדמות בתקופת החיוב</li>
+                    <li data-i18n="useItem5">חישוב שעת השקיעה במקום שלך, ומתי בדיוק התקופה מסתיימת</li>
                 </ul>
                 <p data-i18n="useText2">
                     האפליקציה לא משתפת את המידע שלך עם צדדים שלישיים ואינה משתמשת בו למטרות פרסום או שיווק.
@@ -365,7 +366,7 @@
             <div class="section">
                 <h2 data-i18n="storageTitle">4. אחסון מידע</h2>
                 <p data-i18n="storageText1">
-                    כל המידע נשמר מקומית במכשיר שלך באמצעות UserDefaults של iOS. המידע נשאר במכשיר שלך ולא נשמר בענן.
+                    כל המידע נשמר מקומית במכשיר שלך, באמצעות אחסון ההגדרות של המערכת (UserDefaults ב-iOS, SharedPreferences באנדרואיד). המידע נשאר במכשיר שלך ולא נשלח לשום שרת. באנדרואיד הוא גם אינו נכלל בגיבוי הענן ואינו מועתק למכשיר חדש.
                 </p>
                 <p data-i18n="storageText2">
                     אם תמחק את האפליקציה מהמכשיר, כל המידע שנשמר יימחק גם הוא. אין לנו אפשרות לשחזר את המידע לאחר המחיקה.
@@ -379,7 +380,7 @@
             <div class="section">
                 <h2 data-i18n="securityTitle">5. אבטחת מידע</h2>
                 <p data-i18n="securityText1">
-                    אנו משתמשים בתכונות האבטחה המובנות של מערכת iOS לאחסון המידע. המידע נשמר באופן מקומי בלבד ולא עובר דרך רשת.
+                    אנו משתמשים בתכונות האבטחה המובנות של מערכת ההפעלה (iOS או אנדרואיד) לאחסון המידע. המידע נשמר באופן מקומי בלבד ולא עובר דרך רשת.
                 </p>
                 <p data-i18n="securityText2">
                     עם זאת, שים לב שאם המכשיר שלך לא מוגן (אין סיסמה או Face ID), כל מי שיגש למכשיר יוכל לראות את המידע שנשמר באפליקציה.
@@ -444,7 +445,7 @@
 
     <!-- Footer -->
     <div class="footer">
-        <p data-i18n="footerText">© 2025 חיוב - Chiyuv. כל הזכויות שמורות.</p>
+        <p data-i18n="footerText">© 2026 חיוב - Chiyuv. כל הזכויות שמורות.</p>
     </div>
 
     <script>
@@ -453,15 +454,15 @@
             he: {
                 title: "מדיניות פרטיות",
                 subtitle: "Privacy Policy",
-                lastUpdated: "עודכן לאחרונה: 26 בדצמבר 2025 | Last Updated: December 26, 2025",
+                lastUpdated: "עודכן לאחרונה: 25 בנובמבר 2026 | Last Updated: November 25, 2026",
                 introTitle: "1. מבוא",
                 introText1: "האפליקציה \"חיוב\" (Chiyuv) מכבדת את הפרטיות שלך ומחויבת להגנה על המידע האישי שלך. מדיניות הפרטיות הזו מסבירה איזה מידע נאסף, כיצד הוא משמש ונשמר, ומה הזכויות שלך בנוגע למידע זה.",
                 introText2: "על ידי שימוש באפליקציה, אתה מסכים לאיסוף ושימוש במידע בהתאם למדיניות זו.",
                 collectTitle: "2. איזה מידע נאסף",
                 collectText: "האפליקציה \"חיוב\" אוספת ומאחסנת את המידע הבא, שנשמר מקומית במכשיר שלך בלבד:",
                 collectItem1: "<strong>תאריך פטירה:</strong> התאריך העברי של פטירת ההורה",
-                collectItem2: "<strong>קשרי משפחה:</strong> האם זה אב או אם",
-                collectItem3: "<strong>מיקום:</strong> בחירה בין ארץ ישראל או חו\"ל",
+                collectItem2: "<strong>מקום:</strong> ישראל או חו\"ל, לפי בחירתך",
+                collectItem3: "<strong>מיקום המכשיר (רק אם אישרת):</strong> משמש בזיכרון בלבד כדי לחשב את שעת השקיעה ולזהות אם אתה בישראל. אינו נשמר ואינו נשלח לשום מקום",
                 collectItem4: "<strong>העדפת חזן:</strong> האם עומדים חזן או רק אומרים קדיש",
                 collectNote: "<strong>חשוב:</strong> כל המידע נשמר מקומית במכשיר שלך בלבד ולא נשלח לשרתים חיצוניים או לספקי שירותים שלישיים.",
                 useTitle: "3. כיצד אנו משתמשים במידע",
@@ -470,18 +471,19 @@
                 useItem2: "חישוב מספר הקדישים הנדרש לכל יום",
                 useItem3: "הצגת מידע על סוגי ימים (שבת, חגים, צומות וכו')",
                 useItem4: "מתן סטטיסטיקות והתקדמות בתקופת החיוב",
+                useItem5: "חישוב שעת השקיעה במקום שלך, ומתי בדיוק התקופה מסתיימת",
                 useText2: "האפליקציה לא משתפת את המידע שלך עם צדדים שלישיים ואינה משתמשת בו למטרות פרסום או שיווק.",
                 storageTitle: "4. אחסון מידע",
-                storageText1: "כל המידע נשמר מקומית במכשיר שלך באמצעות UserDefaults של iOS. המידע נשאר במכשיר שלך ולא נשמר בענן.",
+                storageText1: "כל המידע נשמר מקומית במכשיר שלך, באמצעות אחסון ההגדרות של המערכת (UserDefaults ב-iOS, SharedPreferences באנדרואיד). המידע נשאר במכשיר שלך ולא נשלח לשום שרת. באנדרואיד הוא גם אינו נכלל בגיבוי הענן ואינו מועתק למכשיר חדש.",
                 storageText2: "אם תמחק את האפליקציה מהמכשיר, כל המידע שנשמר יימחק גם הוא. אין לנו אפשרות לשחזר את המידע לאחר המחיקה.",
                 storageText3: "אנו ממליצים לך לשמור גיבוי של המידע החשוב באופן עצמאי.",
                 securityTitle: "5. אבטחת מידע",
-                securityText1: "אנו משתמשים בתכונות האבטחה המובנות של מערכת iOS לאחסון המידע. המידע נשמר באופן מקומי בלבד ולא עובר דרך רשת.",
+                securityText1: "אנו משתמשים בתכונות האבטחה המובנות של מערכת ההפעלה (iOS או אנדרואיד) לאחסון המידע. המידע נשמר באופן מקומי בלבד ולא עובר דרך רשת.",
                 securityText2: "עם זאת, שים לב שאם המכשיר שלך לא מוגן (אין סיסמה או Face ID), כל מי שיגש למכשיר יוכל לראות את המידע שנשמר באפליקציה.",
                 childrenTitle: "6. פרטיות ילדים",
                 childrenText: "האפליקציה אינה מכוונת לילדים מתחת לגיל 13 ואיננו אוספים במודע מידע מילדים מתחת לגיל זה. אם אתה הורה או אפוטרופוס וגילית שילדך סיפק לנו מידע אישי, אנא צור איתנו קשר כדי שנוכל למחוק את המידע.",
                 thirdPartyTitle: "7. שירותים של צדדים שלישיים",
-                thirdPartyText: "האפליקציה \"חיוב\" אינה משתמשת בשירותים של צדדים שלישיים, טרקרים, מפרסומות או כלי אנליטיקה. כל המידע נשאר במכשיר שלך בלבד.",
+                thirdPartyText: "האפליקציה \"חיוב\" אינה משתמשת בשירותים של צדדים שלישיים, טרקרים, מפרסומות או כלי אנליטיקה. כל המידע נשאר במכשיר שלך בלבד. באנדרואיד אין לאפליקציה אפילו הרשאה לגשת לאינטרנט.",
                 changesTitle: "8. שינויים במדיניות הפרטיות",
                 changesText1: "אנו עשויים לעדכן את מדיניות הפרטיות מעת לעת. כל שינוי משמעותי יפורסם בעמוד זה עם תאריך העדכון.",
                 changesText2: "מומלץ לבדוק את מדיניות הפרטיות באופן תקופתי כדי להישאר מעודכן על האופן שבו אנו מגנים על המידע שלך.",
@@ -491,20 +493,20 @@
                 contactFacebook: "צור קשר דרך פייסבוק",
                 consentTitle: "10. הסכמה",
                 consentText: "על ידי שימוש באפליקציה \"חיוב\", אתה מסכים למדיניות הפרטיות זו. אם אינך מסכים למדיניות זו, אנא אל תשתמש באפליקציה.",
-                footerText: "© 2025 חיוב - Chiyuv. כל הזכויות שמורות."
+                footerText: "© 2026 חיוב - Chiyuv. כל הזכויות שמורות."
             },
             en: {
                 title: "Privacy Policy",
                 subtitle: "מדיניות פרטיות",
-                lastUpdated: "Last Updated: December 26, 2025 | עודכן לאחרונה: 26 בדצמבר 2025",
+                lastUpdated: "Last Updated: November 25, 2026 | עודכן לאחרונה: 25 בנובמבר 2026",
                 introTitle: "1. Introduction",
                 introText1: "The \"Chiyuv\" app respects your privacy and is committed to protecting your personal information. This privacy policy explains what information is collected, how it is used and stored, and what your rights are regarding this information.",
                 introText2: "By using the app, you agree to the collection and use of information in accordance with this policy.",
                 collectTitle: "2. Information We Collect",
                 collectText: "The \"Chiyuv\" app collects and stores the following information, which is stored locally on your device only:",
                 collectItem1: "<strong>Death Date:</strong> The Hebrew date of the parent's passing",
-                collectItem2: "<strong>Family Relationship:</strong> Whether it's a father or mother",
-                collectItem3: "<strong>Location:</strong> Choice between Israel or abroad",
+                collectItem2: "<strong>Place:</strong> Israel or abroad, as you choose",
+                collectItem3: "<strong>Device location (only if you allow it):</strong> Used in memory only, to work out sunset and whether you are in Israel. It is not saved and not sent anywhere",
                 collectItem4: "<strong>Chazan Preference:</strong> Whether standing as Chazan or only reciting Kaddish",
                 collectNote: "<strong>Important:</strong> All information is stored locally on your device only and is not sent to external servers or third-party service providers.",
                 useTitle: "3. How We Use Information",
@@ -513,18 +515,19 @@
                 useItem2: "Calculating the required number of Kaddish prayers for each day",
                 useItem3: "Displaying information about day types (Shabbat, holidays, fast days, etc.)",
                 useItem4: "Providing statistics and progress for the obligation period",
+                useItem5: "Working out sunset where you are, and exactly when the period ends",
                 useText2: "The app does not share your information with third parties and does not use it for advertising or marketing purposes.",
                 storageTitle: "4. Data Storage",
-                storageText1: "All information is stored locally on your device using iOS UserDefaults. The information remains on your device and is not stored in the cloud.",
+                storageText1: "All information is stored locally on your device, using the system's settings storage (UserDefaults on iOS, SharedPreferences on Android). It remains on your device and is not sent to any server. On Android it is also excluded from cloud backup and is not copied to a new phone.",
                 storageText2: "If you delete the app from your device, all stored information will also be deleted. We cannot recover the information after deletion.",
                 storageText3: "We recommend that you keep a backup of important information independently.",
                 securityTitle: "5. Data Security",
-                securityText1: "We use the built-in security features of the iOS system to store information. The information is stored locally only and does not go through a network.",
+                securityText1: "We use the built-in security features of the operating system (iOS or Android) to store information. The information is stored locally only and does not go through a network.",
                 securityText2: "However, please note that if your device is not protected (no password or Face ID), anyone who accesses the device will be able to see the information stored in the app.",
                 childrenTitle: "6. Children's Privacy",
                 childrenText: "The app is not intended for children under the age of 13 and we do not knowingly collect information from children under this age. If you are a parent or guardian and discover that your child has provided us with personal information, please contact us so we can delete the information.",
                 thirdPartyTitle: "7. Third-Party Services",
-                thirdPartyText: "The \"Chiyuv\" app does not use third-party services, trackers, advertisements, or analytics tools. All information remains on your device only.",
+                thirdPartyText: "The \"Chiyuv\" app does not use third-party services, trackers, advertisements, or analytics tools. All information remains on your device only. On Android the app does not even hold the permission to use the internet.",
                 changesTitle: "8. Changes to Privacy Policy",
                 changesText1: "We may update the privacy policy from time to time. Any significant changes will be posted on this page with the update date.",
                 changesText2: "It is recommended to periodically check the privacy policy to stay updated on how we protect your information.",
@@ -534,7 +537,7 @@
                 contactFacebook: "Contact us on Facebook",
                 consentTitle: "10. Consent",
                 consentText: "By using the \"Chiyuv\" app, you agree to this privacy policy. If you do not agree to this policy, please do not use the app.",
-                footerText: "© 2025 Chiyuv. All rights reserved."
+                footerText: "© 2026 Chiyuv. All rights reserved."
             }
         };
 
