@@ -1146,20 +1146,32 @@ if (moving() && "IntersectionObserver" in window) {
   var track = $("track"), status = $("slide-status");
   /* the opening video plays only while its slide is showing and on screen; it starts paused for reduced motion */
   var vid = $("hero-video"), vbtn = $("vid-toggle"), heroSeen = true;
-  var stopped = !moving();
+  var stopped = !moving(), held = false;
   function syncVideo() {
     if (!vid) return;
-    if (at === 0 && heroSeen && !stopped) { var p = vid.play(); if (p) p.catch(function () { stopped = true; label(); }); }
+    if (at === 0 && heroSeen && !stopped) {
+      var p = vid.play();
+      if (p) p.then(function () { held = false; label(); }, function (e) {
+        /* the browser holds back a video that starts by itself (an iPhone in low power mode, the browser inside some apps):
+           it starts at the first touch on the page. A play cut short by scrolling away is simply tried again later. */
+        if (e && e.name === "NotAllowedError") { held = true; label(); }
+      });
+    }
     else vid.pause();
     label();
   }
   function label() {
-    vbtn.setAttribute("aria-label", stopped ? "הפעלת הווידאו" : "השהיית הווידאו");
-    vbtn.querySelector("use").setAttribute("href", stopped ? "#i-play" : "#i-pause");
+    var off = stopped || held;
+    vbtn.setAttribute("aria-label", off ? "הפעלת הווידאו" : "השהיית הווידאו");
+    vbtn.querySelector("use").setAttribute("href", off ? "#i-play" : "#i-pause");
   }
   if (vid) {
+    var wake = function (e) { if (held && !stopped && !(e.target.closest && e.target.closest("#vid-toggle"))) { held = false; syncVideo(); } };
+    ["touchend", "pointerup", "click", "keydown"].forEach(function (t) { document.addEventListener(t, wake, { capture: true, passive: true }); });
+    vid.addEventListener("loadeddata", function () { if (!held) syncVideo(); });
     vbtn.addEventListener("click", function () {
-      stopped = !stopped; syncVideo();
+      if (held) { held = false; stopped = false; } else stopped = !stopped;
+      syncVideo();
       if (moving()) vbtn.animate([{ transform: "scale(.7)", opacity: .4 }, { transform: "none", opacity: .9 }], { duration: 340, easing: "cubic-bezier(.2, .75, .2, 1)" });
     });
     new IntersectionObserver(function (en) { heroSeen = en[0].isIntersecting; syncVideo(); }).observe($("hero"));
