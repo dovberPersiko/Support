@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>טובי כץ, ציורים מקוריים</title>
+<meta name="description" content="גלריית הציורים המקוריים של האמנית טובי כץ — יצירות אקרילי על קנבס בהשראת מסורת ישראל והחסידות. אור, צבע ומשמעות.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500&family=IBM+Plex+Sans+Hebrew:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="alternate" hreflang="he" href="https://tovikatz.com/">
+<link rel="alternate" hreflang="en" href="https://tovikatz.com/en/">
+<link rel="preload" as="image" href="images/video/hero-loop-poster.jpg">
+<script>
+/* settings chosen in the accessibility menu, applied before the page is drawn (shared by both languages) */
+(function () {
+  var d = document.documentElement; d.classList.add("js");
+  try {
+    var s = JSON.parse(localStorage.getItem("tk-a11y") || "{}");
+    if (s.size > 1) d.style.fontSize = s.size * 100 + "%";
+    ["contrast", "readable", "links", "still"].forEach(function (k) { if (s[k]) d.classList.add("a11y-" + k); });
+  } catch (e) {}
+})();
+</script>
+<style>
+:root {
+  /* Hauser & Wirth: white page, one sturdy grotesque, #222 ink with #4e4e4e text, light-grey (#f6f6f6) bands and
+     mats behind the art, thin outlined buttons, a charcoal footer. Their serif appears only on opening titles. */
+  --ink: #222222;
+  --grey: #4e4e4e;
+  --muted: #767676;
+  --panel: #f6f6f6;
+  --line: #e2e2e2;
+  --white: #ffffff;
+  --foot: #222222;
+  --foot-muted: #a6a6a6;
+  --sans: "IBM Plex Sans Hebrew", Arial, sans-serif;
+  --serif: "Frank Ruhl Libre", "Times New Roman", serif;
+  --gutter: clamp(20px, 7vw, 108px);
+  --max: 1296px;
+  --top: 60px;
+  --nav: 60px;
+  --ease: cubic-bezier(.2, .75, .2, 1);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--white); scroll-behavior: smooth; scroll-padding-top: calc(var(--top) + 16px); }
+body { margin: 0; padding-top: calc(var(--top) + var(--nav) + 1px); background: var(--white); color: var(--ink); font-family: var(--sans); font-size: 1rem; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+[hidden] { display: none !important; }
+h1, h2, h3, p, figure, ul, ol, dl, dd { margin: 0; padding: 0; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; text-wrap: balance; }
+a { color: inherit; }
+button, input { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wrap { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
+.skip { position: fixed; inset-inline-start: 12px; top: -80px; z-index: 80; padding: 10px 18px; background: var(--ink); color: var(--white); }
+.skip:focus { top: 12px; }
+.ico { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.5; }
+
+/* buttons as H&W draws them: a hairline box, or a solid one for the form */
+.line-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 0 24px; border: 1px solid var(--ink); background: transparent; color: var(--ink); font-size: 0.9375rem; font-weight: 500; letter-spacing: .03em; text-decoration: none; cursor: pointer; transition: background-color .26s, color .26s; }
+.line-btn:hover { background: var(--ink); color: var(--white); }
+.solid-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 30px; border: 1px solid var(--ink); background: var(--ink); color: var(--white); font-size: 0.9375rem; font-weight: 500; letter-spacing: .03em; cursor: pointer; transition: background-color .26s, color .26s; }
+.solid-btn:hover { background: var(--white); color: var(--ink); }
+/* underlines draw in from the start (the right) on hover; standing underlines withdraw */
+.u, .hdr-nav a, .hdr-nav button, .hdr-btn .t, .hdr-lang, .c-title button, .foot-cols a:not(.white-btn), .foot-base a, .foot-base button, .sheet-nav button, .detail {
+  background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 100% 100%; background-size: 0 1px;
+  text-decoration: none; transition: background-size .52s var(--ease);
+}
+.u { padding-bottom: 3px; background-position: 0 100%; background-size: 100% 1px; }
+/* in English the page reads left to right, so the lines draw from the left */
+[dir="ltr"] :is(.hdr-nav a, .hdr-nav button, .hdr-btn .t, .hdr-lang, .c-title button, .foot-cols a:not(.white-btn), .foot-base a, .foot-base button, .sheet-nav button, .detail) { background-position: 0 100%; }
+[dir="ltr"] .u { background-position: 100% 100%; }
+.arrow-link { display: inline-flex; align-items: center; gap: 8px; padding: 6px 0; border: 0; background: none; text-decoration: none; font-size: 1.0625rem; cursor: pointer; }
+.arrow-link .ico, .arrow .ico, .sheet-nav .ico { transition: transform .45s var(--ease); }
+@media (hover: hover) { /* on touch screens a tap would leave these stuck on */
+  .hdr-btn:hover .t { background-size: 100% 1px; }
+  :is(.hdr-nav a, .hdr-nav button, .hdr-lang, .c-title button, .foot-cols a:not(.white-btn), .foot-base a, .foot-base button, .sheet-nav button, .detail):hover { background-size: 100% 1px; }
+  .u:hover { background-size: 0 1px; }
+  .arrow-link:hover .ico, #next:hover .ico, #s-next:hover .ico { transform: translateX(-5px); }
+  #prev:hover .ico, #s-prev:hover .ico { transform: translateX(5px); }
+  [dir="ltr"] :is(.arrow-link, #next, #s-next):hover .ico { transform: translateX(5px); }
+  [dir="ltr"] :is(#prev, #s-prev):hover .ico { transform: translateX(-5px); }
+}
+
+/* things that come into view as you scroll (only those below the fold when the page opens) */
+.rv { opacity: 0; transform: translateY(28px); }
+.rv.in { opacity: 1; transform: none; transition: opacity 1.17s ease, transform 1.43s var(--ease); }
+.row.two .art.rv.in:nth-child(2), .cards li.rv.in:nth-child(2) { transition-delay: .16s; }
+.cards li.rv.in:nth-child(3) { transition-delay: .31s; }
+
+/* header: the name centred, the menu on a second row that folds away once you scroll */
+.hdr { position: fixed; inset: 0 0 auto; z-index: 40; background: var(--white); border-bottom: 1px solid var(--line); }
+.hdr-top { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: var(--top); }
+.mark { grid-column: 2; font-size: 1.1875rem; font-weight: 500; letter-spacing: .32em; margin-right: -.32em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+/* my collection, the cart and private viewing, at the end of the top row */
+.hdr-end { grid-column: 3; justify-self: end; display: flex; align-items: center; gap: clamp(12px, 1.8vw, 28px); }
+.hdr-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
+.hdr-btn .t { padding-block: 4px; }
+.hdr-btn .ico { width: 22px; height: 22px; stroke-width: 1.4; }
+.hdr-btn .n { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; background: var(--ink); color: var(--white); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+.hdr-btn .n:empty { display: none; }
+.hdr-nav { height: var(--nav); overflow: hidden; border-top: 1px solid var(--line); transition: height .39s ease, border-color .39s; }
+.hdr-nav ul { list-style: none; display: flex; justify-content: center; align-items: center; gap: clamp(24px, 4.2vw, 68px); height: var(--nav); transition: opacity .33s ease, transform .39s var(--ease); }
+.hdr-nav button { padding: 6px 0; border: 0; background-color: transparent; font-size: 0.9375rem; font-weight: 500; letter-spacing: .02em; white-space: nowrap; cursor: pointer; }
+.hdr-nav a { display: block; padding: 6px 0; font-size: 0.9375rem; font-weight: 500; letter-spacing: .02em; white-space: nowrap; }
+.hdr.folded .hdr-nav { height: 0; border-top-color: transparent; }
+.hdr.folded .hdr-nav ul { opacity: 0; transform: translateY(-8px); }
+/* a keyboard user who tabs into the folded menu gets it back, so the focused link is never hidden */
+.hdr.folded .hdr-nav:focus-within { height: var(--nav); border-top-color: var(--line); }
+.hdr.folded .hdr-nav:focus-within ul { opacity: 1; transform: none; }
+
+/* language and accessibility, at the start of the top row */
+.hdr-tools { grid-column: 1; grid-row: 1; justify-self: start; position: relative; display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); }
+.hdr-lang { padding-block: 6px; font-size: 0.9375rem; font-weight: 500; }
+.hdr-a11y { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
+.hdr-a11y .ico { width: 24px; height: 24px; stroke-width: 1.4; }
+.hdr-a11y[aria-expanded="true"] { text-decoration: underline; text-underline-offset: 6px; }
+.a11y-panel { position: absolute; top: calc(100% + 8px); inset-inline-start: 0; z-index: 50; width: min(320px, calc(100vw - 2 * var(--gutter))); padding: 22px 22px 18px; border: 1px solid var(--ink); background: var(--white); color: var(--ink); box-shadow: 0 12px 32px rgb(0 0 0 / .12); }
+.a11y-panel h2 { margin-bottom: 14px; font-size: 1.0625rem; font-weight: 600; }
+.a11y-size { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; margin-bottom: 10px; }
+.a11y-size button { min-height: 40px; padding: 0 8px; border: 1px solid var(--ink); background: var(--white); font-size: 0.875rem; font-weight: 500; cursor: pointer; }
+.a11y-size button:disabled { border-color: #8a8a8a; color: #6b6b6b; cursor: default; }
+.a11y-size output { min-width: 3.5em; font-size: 0.875rem; text-align: center; }
+.a11y-panel ul { list-style: none; border-top: 1px solid var(--line); }
+.a11y-panel li { border-bottom: 1px solid var(--line); }
+.a11y-opt { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 44px; padding: 0; border: 0; background: none; font-size: 0.9375rem; text-align: start; cursor: pointer; }
+.a11y-opt::after { content: ""; flex: none; width: 16px; height: 16px; border: 1px solid var(--ink); }
+.a11y-opt[aria-pressed="true"]::after { background: var(--ink); box-shadow: inset 0 0 0 3px var(--white); }
+.a11y-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-top: 14px; }
+.a11y-foot button { padding: 4px 0; border: 0; background: none; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* opening: a painting detail across the page, the title centred in white */
+.hero { position: relative; height: clamp(440px, calc(100svh - 200px), 780px); overflow: hidden; background: #1c1c1c; color: var(--white); touch-action: pan-y; }
+.slide { position: absolute; inset: 0; opacity: 0; transition: opacity .91s ease; }
+.slide.on { opacity: 1; z-index: 1; }
+/* changing slides: the new painting settles from a slight zoom, its title and button rise in one after another
+   (the first slide is already in place when the page opens, so nothing moves on arrival) */
+.slide > img, .slide > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos); transform: scale(calc(var(--zoom) * 1.08)); transform-origin: var(--pos); transition: transform 2.34s var(--ease); }
+.slide.on > img, .slide.on > video { transform: scale(var(--zoom)); }
+.slide .slide-text > *, .slide .detail { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform 1.04s var(--ease), background-color .26s, color .26s, background-size .52s var(--ease); }
+.slide.on .slide-text > *, .slide.on .detail { opacity: 1; transform: none; transition-delay: .33s, .33s, 0s, 0s, 0s; }
+.slide.on .slide-text > :nth-child(2) { transition-delay: .43s, .43s, 0s, 0s, 0s; }
+.slide.on .slide-text > :nth-child(3) { transition-delay: .53s, .53s, 0s, 0s, 0s; }
+.slide.on .slide-text > :nth-child(4), .slide.on .detail { transition-delay: .65s, .65s, 0s, 0s, 0s; }
+.vid-toggle { position: absolute; z-index: 2; bottom: 10px; inset-inline-end: calc(var(--gutter) - 12px); display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 0; background: none; color: var(--white); cursor: pointer; opacity: .9; }
+.vid-toggle:hover { opacity: 1; }
+.vid-toggle .ico { width: 20px; height: 20px; fill: currentColor; stroke: none; filter: drop-shadow(0 0 2px rgb(0 0 0 / .6)); }
+/* a shade over the painting so white text reads; deeper at the foot, where the small credit sits */
+.slide::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 34% 40% at 50% 54%, rgb(0 0 0 / .26), rgb(0 0 0 / 0) 100%), linear-gradient(to top, rgb(0 0 0 / .45), rgb(0 0 0 / 0) 26%), rgb(0 0 0 / .32); }
+.slide-text { position: absolute; z-index: 1; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px var(--gutter); text-align: center; }
+.slide .title { font-family: var(--serif); font-size: clamp(3.25rem, 7vw, 6rem); font-weight: 500; line-height: 1.05; }
+.slide .sub { margin-top: 10px; font-size: clamp(1.125rem, 1.6vw, 1.3125rem); font-weight: 500; }
+.slide .meta { margin-top: 18px; font-size: 1.0625rem; font-weight: 500; }
+.slide :is(.title, .sub, .meta, .go) { text-shadow: 0 0 2px rgb(0 0 0 / .35), 0 1px 16px rgb(0 0 0 / .4); }
+.slide .go { background-color: rgb(0 0 0 / .18); }
+.slide .go:hover { background-color: var(--white); text-shadow: none; }
+.go { display: inline-flex; align-items: center; min-height: 46px; margin-top: 44px; padding: 0 28px; border: 1px solid var(--white); background: transparent; color: var(--white); font-size: 0.9375rem; font-weight: 500; letter-spacing: .04em; text-decoration: none; cursor: pointer; transition: background-color .26s, color .26s; }
+.go:hover { background: var(--white); color: var(--ink); }
+.detail { position: absolute; z-index: 1; bottom: 14px; inset-inline-start: var(--gutter); padding: 4px 0; border: 0; background-color: transparent; color: var(--white); font-size: 0.8125rem; text-align: start; cursor: pointer; max-width: calc(100% - 2 * var(--gutter) - 48px); }
+.hero-bar { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(16px, 4vw, 56px); width: min(100% - 2 * var(--gutter), 1130px); height: 76px; margin-inline: auto; }
+.arrow { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; }
+.arrow .ico { width: 26px; height: 26px; stroke-width: 1.3; }
+.track { position: relative; height: 1px; background: var(--line); }
+.track span { position: absolute; top: -1px; inset-inline-start: calc(var(--i, 0) * 100% / var(--n, 3)); width: calc(100% / var(--n, 3)); height: 3px; background: var(--ink); transition: inset-inline-start .59s ease; }
+
+/* info band, like the grey panel under an H&W exhibition title */
+.info { background: var(--panel); }
+.info .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 40px; align-items: start; padding-block: 40px 44px; }
+.info dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 40px; }
+.info dt { margin-bottom: 8px; font-size: 0.875rem; font-weight: 600; letter-spacing: .02em; }
+.info dd { font-size: 1rem; line-height: 1.5rem; }
+.info .line-btn { align-self: center; }
+
+/* the statement: one large sentence, then a narrower column of text */
+.intro { padding-block: clamp(72px, 8vw, 112px) clamp(32px, 4vw, 56px); }
+.lead { width: min(100% - 2 * var(--gutter), 856px); margin-inline: auto; color: #000000; font-size: clamp(1.375rem, 2.1vw, 1.75rem); line-height: 1.32; }
+.intro .body { display: grid; gap: 16px; width: min(100% - 2 * var(--gutter), 636px); margin: clamp(32px, 4vw, 56px) auto 0; color: var(--grey); }
+
+/* works: each painting on a light-grey mat, alone or in a pair, the caption under it */
+.works { padding-block: clamp(56px, 6vw, 88px) 0; }
+.h-sec { font-size: clamp(1.75rem, 2.6vw, 2.25rem); font-weight: 600; line-height: 1.2; }
+.rows { display: grid; gap: clamp(64px, 7vw, 104px); width: min(100%, 1000px); margin: clamp(40px, 5vw, 64px) auto 0; }
+.row { display: flex; justify-content: center; gap: clamp(24px, 10.6%, 106px); }
+.row.two .art { flex: 0 1 444px; min-width: 0; }
+.row.one.tall .art { width: min(100%, 444px); }
+.row.one.land .art { width: min(100%, 760px); }
+.row.one.wide .art { width: 100%; }
+.mat { position: relative; display: block; width: 100%; padding: 0; border: 0; background: var(--panel); cursor: pointer; overflow: hidden; }
+/* the painting fades in once it has loaded, and lifts a touch under the pointer */
+.mat img { transition: opacity 1.04s ease, transform 1.04s var(--ease); }
+@media (hover: hover) { .mat:hover img { transform: scale(1.025); } }
+.js .mat img:not(.ld), .js .bio img:not(.ld) { opacity: 0; }
+.bio img { transition: opacity 1.04s ease; }
+.row.two .mat { aspect-ratio: 4 / 5; }
+.row.two .mat img { position: absolute; top: 11%; left: 12%; width: 76%; height: 78%; object-fit: contain; }
+.row.one .mat { padding: clamp(24px, 7%, 64px); }
+.row.one .mat img { width: 100%; height: auto; }
+.art figcaption { margin-top: 22px; font-size: 1rem; line-height: 1.625rem; }
+.c-artist { font-weight: 600; }
+.c-title button { padding: 0 0 1px; border: 0; background-color: transparent; font-weight: 500; text-align: start; cursor: pointer; }
+.c-price { color: var(--grey); }
+
+/* the story, as a full-width band between the works */
+.band { position: relative; display: grid; place-items: center; height: clamp(380px, 40vw, 560px); margin-top: clamp(88px, 9vw, 128px); overflow: hidden; background: #16314f; color: var(--white); text-align: center; }
+.band > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%; transform: scale(1.5); transform-origin: 30% 40%; }
+.band::after { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .36); }
+.band-text { position: relative; z-index: 1; padding-inline: var(--gutter); }
+/* the band itself does not fade: its painting eases back into place and the words rise in */
+.band.rv { opacity: 1; transform: none; }
+.band.rv > img { transform: scale(1.64); }
+.band.rv.in > img { transform: scale(1.5); transition: transform 3.12s var(--ease); }
+.band.rv .band-text > * { opacity: 0; transform: translateY(20px); }
+.band.rv.in .band-text > * { opacity: 1; transform: none; transition: opacity .91s ease, transform 1.17s var(--ease), background-color .26s, color .26s; transition-delay: .39s, .39s, 0s, 0s; }
+.band.rv.in .band-text > :nth-child(2) { transition-delay: .52s, .52s, 0s, 0s; }
+.band.rv.in .band-text > :nth-child(3) { transition-delay: .72s, .72s, 0s, 0s; }
+.band h2 { font-size: clamp(2.5rem, 5vw, 4.5rem); font-weight: 700; line-height: 1.1; }
+.band p { margin-top: 10px; font-size: clamp(1.125rem, 1.6vw, 1.3125rem); font-weight: 500; }
+.band .go { margin-top: 48px; }
+
+/* sections after the works */
+.sec { padding-block: clamp(80px, 9vw, 128px); }
+.sec + .sec { border-top: 1px solid var(--line); }
+.works + .sec { margin-top: clamp(88px, 9vw, 128px); border-top: 1px solid var(--line); }
+
+/* the artist, laid out like an H&W artist page */
+.bio { display: grid; grid-template-columns: minmax(0, 615px) minmax(0, 636px); justify-content: space-between; gap: 40px; margin-top: clamp(32px, 4vw, 48px); }
+.bio figure img { width: min(100%, 420px); height: auto; }
+.bio figcaption { margin-top: 10px; color: var(--muted); font-size: 0.875rem; }
+.bio-text { display: grid; gap: 28px; align-content: start; color: var(--grey); font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.45; }
+.process { width: min(100%, 856px); margin: clamp(72px, 8vw, 112px) auto 0; }
+.process dl { display: grid; grid-template-columns: 144px minmax(0, 1fr); gap: 22px 24px; margin-top: 28px; }
+.process dt { color: var(--grey); }
+
+/* collectors: an H&W section head, then three light-grey cards */
+.sec-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; margin-bottom: clamp(32px, 4vw, 44px); }
+.sec-head .vr { width: 1px; height: 40px; background: var(--ink); }
+.cards { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.cards li { padding: 28px 24px 36px; background: var(--panel); }
+.cards h3 { margin-bottom: 10px; font-size: 1.25rem; font-weight: 500; line-height: 1.75rem; }
+.cards p { color: var(--grey); }
+
+/* contact and the collectors list */
+.contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px clamp(40px, 7vw, 112px); align-items: start; }
+.contact .note { max-width: 46ch; margin-top: 20px; color: var(--grey); font-size: clamp(1.0625rem, 1.4vw, 1.25rem); line-height: 1.45; }
+.ways { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 32px; margin-block: 36px; }
+.ways dt { font-size: 0.875rem; font-weight: 600; line-height: 1.625rem; }
+.ways dd { font-size: 1.0625rem; line-height: 1.625rem; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+.signup { padding: clamp(28px, 4vw, 48px); background: var(--panel); }
+.signup h2 { font-size: 1.75rem; font-weight: 600; }
+.signup .note { margin-top: 12px; color: var(--grey); font-size: 1rem; }
+.signup form { margin-top: 28px; }
+.field { display: grid; gap: 6px; margin-bottom: 18px; font-size: 0.875rem; font-weight: 500; }
+.field input { min-height: 50px; padding: 0 16px; border: 1px solid #8a8a8a; border-radius: 0; background: var(--white); color: var(--ink); font-size: 1rem; transition: border-color .33s; }
+.field input:hover { border-color: #8a8a8a; }
+.field input:focus-visible { outline: 2px solid var(--ink); outline-offset: 0; border-color: var(--ink); }
+.check { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 20px; color: var(--grey); font-size: 0.875rem; }
+.check input { width: 18px; height: 18px; margin: 2px 0 0; flex: none; accent-color: var(--ink); }
+.form-msg { min-height: 1.5em; margin-bottom: 12px; font-size: 0.875rem; }
+/* a field left empty is marked by a heavier border as well as named in the message */
+.field input[aria-invalid="true"] { border: 2px solid var(--ink); }
+.check input[aria-invalid="true"] { outline: 2px solid var(--ink); outline-offset: 2px; }
+.signup .fine { margin-top: 14px; color: var(--grey); font-size: 0.875rem; }
+.form-msg.err { font-weight: 600; }
+
+/* footer: charcoal, columns of links, a white button */
+.foot { background: var(--foot); color: var(--white); }
+.foot-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 36px 40px; padding-block: 56px 48px; }
+.foot h2 { margin-bottom: 18px; color: var(--foot-muted); font-size: 0.875rem; font-weight: 500; letter-spacing: .02em; }
+.foot ul { list-style: none; display: grid; gap: 12px; }
+.foot a { padding-bottom: 3px; font-size: 0.9375rem; font-weight: 500; text-decoration: none; }
+.foot .white-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 26px; border: 1px solid var(--white); background: var(--white); color: var(--ink); font-size: 0.9375rem; font-weight: 500; letter-spacing: .03em; transition: background-color .33s, color .33s; }
+.foot .white-btn:hover { background: transparent; color: var(--white); }
+.foot-base { border-top: 1px solid #3c3c3c; }
+.foot-base .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 32px; padding-block: 22px; color: var(--foot-muted); font-size: 0.8125rem; }
+.foot-base .mark { font-size: 0.875rem; color: var(--white); }
+.foot-base a, .foot-base button { padding: 4px 0; border: 0; background-color: transparent; color: var(--white); font-size: 0.8125rem; font-weight: 500; cursor: pointer; }
+.foot-legal { flex-basis: 100%; max-width: 92ch; color: var(--foot-muted); font-size: 0.75rem; line-height: 1.6; }
+
+/* artwork view, as an H&W lightbox: the painting on a grey panel, the details beside it */
+dialog { width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: var(--white); color: var(--ink); }
+dialog::backdrop { background: transparent; }
+/* while the view measures itself before the opening motion, nothing of it shows */
+#sheet.is-opening { background: transparent; }
+#sheet.is-opening .sheet-head, #sheet.is-opening .sheet-text, #sheet.is-opening .mat-lg, #sheet.is-opening .media-bar { opacity: 0; }
+.ghost { position: fixed; z-index: 10; max-width: none; margin: 0; pointer-events: none; transform-origin: 0 0; will-change: transform; }
+.sheet-head { position: sticky; top: 0; z-index: 3; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; height: var(--top); padding-inline: var(--gutter); background: var(--white); border-bottom: 1px solid var(--line); }
+.x { grid-column: 3; justify-self: end; display: grid; place-items: center; width: 44px; height: 44px; margin-inline-end: -10px; padding: 0; border: 0; background: none; cursor: pointer; }
+.x .ico { width: 24px; height: 24px; stroke-width: 1.4; transition: transform .52s var(--ease); }
+@media (hover: hover) { .x:hover .ico { transform: rotate(90deg); } }
+.sheet-body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(32px, 7vw, 120px); height: calc(100% - var(--top) - 1px); padding-inline: clamp(20px, 2.2vw, 32px) var(--gutter); }
+.sheet-media { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 14px; min-height: 0; padding-block: 28px 20px; }
+.mat-lg { display: grid; place-items: center; min-height: 0; padding: clamp(20px, 4vw, 56px); background: var(--panel); }
+.view { display: grid; place-items: center; width: 100%; min-height: 0; }
+.zoom { position: relative; display: inline-block; }
+.zoom img { width: auto; height: auto; max-width: 100%; max-height: calc(100dvh - var(--top) - 210px); }
+.lens { position: absolute; width: 220px; height: 220px; border: 1px solid var(--white); border-radius: 50%; background-repeat: no-repeat; box-shadow: 0 8px 24px rgb(0 0 0 / .3); pointer-events: none; opacity: 0; transform: scale(.85); transition: opacity .26s ease, transform .39s var(--ease); }
+.lens.on { opacity: 1; transform: none; }
+.media-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; color: var(--muted); font-size: 0.875rem; }
+.hint-paint { display: none; }
+@media (hover: hover) and (pointer: fine) { .hint-paint { display: block; } }
+.stage { position: relative; width: min(100%, calc((100dvh - var(--top) - 230px) * var(--room-ar, 1.333))); overflow: hidden; touch-action: none; user-select: none; }
+.stage > img { width: 100%; height: auto; }
+.stage .art-on-wall { position: absolute; transform: translate(-50%, -50%); cursor: grab; box-shadow: 0 2px 3px rgb(0 0 0 / .3), 0 16px 24px -8px rgb(0 0 0 / .45); }
+.stage .art-on-wall img { width: 100%; height: auto; pointer-events: none; }
+.rooms-pick { display: flex; gap: 18px; }
+.rooms-pick button { min-height: 28px; padding: 4px 0 2px; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--muted); font-size: 0.875rem; cursor: pointer; transition: color .33s, border-color .33s; }
+.rooms-pick button:hover { color: var(--ink); }
+.rooms-pick button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.media-bar .line-btn { min-height: 38px; padding: 0 18px; font-size: 0.875rem; }
+.sheet-text { overflow: auto; padding-block: 44px 40px; }
+.s-artist { font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.sheet-text h2 { margin-top: 12px; font-size: 1.0625rem; font-weight: 600; line-height: 1.625rem; }
+.s-latin { color: var(--muted); font-size: 0.9375rem; text-align: right; }
+[dir="ltr"] .s-latin { text-align: left; }
+.s-lines { list-style: none; display: grid; gap: 2px; margin-top: 8px; font-size: 1rem; line-height: 1.625rem; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 28px; }
+.s-desc { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); color: var(--grey); }
+.story { display: grid; gap: 12px; margin-top: 24px; color: var(--grey); }
+.story h3 { color: var(--ink); font-size: 1.0625rem; font-weight: 600; }
+.s-copy { margin-top: 28px; color: var(--muted); font-size: 0.75rem; }
+.sheet-nav { display: flex; justify-content: space-between; margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--line); }
+.sheet-nav button { display: inline-flex; align-items: center; gap: 8px; padding: 0 0 3px; border: 0; background-color: transparent; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
+
+/* works: the real site's filters, and the guided tour */
+.works-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 22px; }
+.filters { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.filters button { min-height: 36px; padding: 4px 0; border: 0; border-bottom: 1px solid transparent; background: none; color: var(--grey); font-size: 0.9375rem; font-weight: 500; cursor: pointer; transition: color .33s, border-color .33s; }
+.filters button:hover { color: var(--ink); }
+.filters button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+.works-empty { margin-top: 48px; color: var(--grey); font-size: 1.0625rem; }
+/* the heart on each painting: mark it for my collection */
+.art { position: relative; }
+.fav-btn { position: absolute; top: 0; inset-inline-end: 0; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: var(--white); color: var(--ink); cursor: pointer; }
+.fav-btn .ico, .links .ico { transition: fill .26s; }
+[aria-pressed="true"] > .ico { fill: currentColor; }
+
+/* artwork view: zoom, the room tools, and what can be done with the work */
+.zoom { cursor: zoom-in; touch-action: pan-y; }
+.zoom.zoomed { overflow: hidden; cursor: grab; touch-action: none; }
+.zoom.zoomed .lens { display: none; }
+#s-img { transform-origin: 50% 50%; user-select: none; }
+#s-video, #tour-video { width: 100%; max-height: calc(100dvh - var(--top) - 210px); background: var(--panel); }
+.media-bar p { margin: 0; }
+.hint-mouse { display: none; }
+@media (hover: hover) and (pointer: fine) { .hint-mouse { display: inline; } }
+.room-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; }
+.upload { position: relative; padding: 4px 0; color: var(--ink); font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.upload input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+.upload:focus-within { outline: 2px solid var(--ink); outline-offset: 3px; }
+.size { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-size: 0.875rem; }
+.size input { width: 120px; accent-color: var(--ink); }
+.media-acts { display: flex; flex-wrap: wrap; gap: 10px; }
+.room-note { flex-basis: 100%; font-size: 0.8125rem; }
+.links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; margin-top: 18px; }
+.links button, .links a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0; border: 0; background: none; color: var(--ink); font-size: 0.9375rem; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; cursor: pointer; }
+.links .ico { width: 18px; height: 18px; }
+.solid-btn:disabled { border-color: #8a8a8a; background: #8a8a8a; cursor: default; }
+.solid-btn:disabled:hover { background: #8a8a8a; color: var(--white); }
+
+/* cart and my collection: panels that slide in from the end of the page */
+dialog.drawer { width: min(460px, 100%); height: 100%; margin: 0; margin-inline-start: auto; overflow: auto; border-inline-start: 1px solid var(--ink); }
+dialog.modal { width: min(100% - 32px, 620px); height: auto; max-height: calc(100dvh - 48px); margin: auto; overflow: auto; border: 1px solid var(--ink); }
+:is(dialog.drawer, dialog.modal)::backdrop { background: rgb(0 0 0 / .45); }
+.dr-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: var(--top); padding-inline: 24px 14px; background: var(--white); border-bottom: 1px solid var(--line); }
+.dr-head h2 { font-size: 1.25rem; font-weight: 600; }
+.dr-body { padding: 22px 24px 30px; }
+.dr-sub { margin-bottom: 18px; color: var(--grey); font-size: 0.9375rem; }
+.items { list-style: none; display: grid; gap: 20px; }
+.item { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 18px; align-items: start; }
+.item .thumb { display: grid; place-items: center; width: 96px; height: 96px; padding: 10px; border: 0; background: var(--panel); cursor: pointer; }
+.item .thumb img { max-width: 100%; max-height: 76px; width: auto; height: auto; }
+.item h3 { font-size: 1rem; font-weight: 600; line-height: 1.4; }
+.item p { color: var(--grey); font-size: 0.9375rem; }
+.item .rm { margin-top: 4px; padding: 4px 0; border: 0; background: none; font-size: 0.875rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.empty-note { color: var(--grey); }
+.dr-foot { display: grid; gap: 12px; margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
+.total { display: flex; justify-content: space-between; margin-bottom: 4px; font-size: 1.125rem; font-weight: 600; }
+.dr-foot :is(.solid-btn, .line-btn) { justify-content: center; width: 100%; padding-block: 10px; text-align: center; line-height: 1.4; }
+.dr-note { margin-top: 4px; color: var(--grey); font-size: 0.875rem; }
+.field :is(select, textarea) { padding: 12px 16px; border: 1px solid #8a8a8a; border-radius: 0; background: var(--white); color: var(--ink); font: inherit; font-size: 1rem; font-weight: 400; }
+.field select { min-height: 50px; padding-block: 0; }
+.field :is(select, textarea):focus-visible { outline: 2px solid var(--ink); outline-offset: 0; border-color: var(--ink); }
+.field input::placeholder, .field textarea::placeholder { color: #6b6b6b; }
+.form-acts { display: flex; flex-wrap: wrap; gap: 12px; }
+.inq-sent h3 { font-size: 1.25rem; font-weight: 600; }
+.inq-sent p { margin-block: 10px 24px; color: var(--grey); }
+
+/* certificate of authenticity: a framed sheet */
+dialog.cert { width: min(100% - 32px, 600px); }
+.cert-x { position: absolute; top: 30px; inset-inline-end: 30px; z-index: 1; margin: 0; }
+.cert-sheet { display: grid; justify-items: center; gap: 10px; margin: 18px; padding: clamp(28px, 6vw, 52px) clamp(20px, 5vw, 44px); text-align: center; box-shadow: inset 0 0 0 1px var(--ink), inset 0 0 0 6px var(--white), inset 0 0 0 7px var(--ink); }
+.cert-sheet .mark { grid-column: auto; font-size: 0.875rem; margin-right: -.32em; }
+.cert-sheet h2 { font-family: var(--serif); font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 500; }
+.cert-art { display: grid; place-items: center; width: min(100%, 300px); height: 190px; margin-top: 8px; padding: 16px; background: var(--panel); }
+.cert-art img { max-width: 100%; max-height: 158px; width: auto; height: auto; }
+.cert-title { margin-top: 8px; font-size: 1.0625rem; font-weight: 600; }
+.cert-meta { color: var(--grey); font-size: 0.9375rem; line-height: 1.6; }
+.cert-foot { display: flex; justify-content: space-between; align-items: end; gap: 24px; width: 100%; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.cert-sig { display: grid; gap: 2px; text-align: start; }
+.cert-sig span { color: var(--grey); font-size: 0.8125rem; }
+.cert-sig strong { font-family: var(--serif); font-size: 1.5rem; font-weight: 500; }
+.cert-qr { display: grid; justify-items: center; gap: 4px; color: var(--grey); font-size: 0.75rem; }
+.cert-qr svg { width: 92px; height: 92px; }
+
+/* guided tour: one work at a time, its story beside it */
+.tour-of { grid-column: 1; grid-row: 1; color: var(--grey); font-size: 0.875rem; }
+#tour .mat-lg img { max-width: 100%; max-height: calc(100dvh - var(--top) - 120px); width: auto; height: auto; }
+#tour .sheet-media { grid-template-rows: minmax(0, 1fr); padding-bottom: 28px; }
+.tour-meta { margin-top: 8px; color: var(--grey); }
+#tour .story { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+
+/* back to top and WhatsApp, at the end of the page's foot */
+.floats { position: fixed; z-index: 30; bottom: 20px; inset-inline-end: 20px; display: grid; gap: 10px; }
+.float { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--ink); background: var(--white); color: var(--ink); cursor: pointer; box-shadow: 0 4px 14px rgb(0 0 0 / .12); transition: background-color .26s, color .26s, opacity .39s, transform .39s var(--ease), visibility .39s; }
+.float:hover { background: var(--ink); color: var(--white); }
+.float .ico { width: 22px; height: 22px; }
+.float.off { opacity: 0; transform: translateY(10px); visibility: hidden; }
+
+/* accessibility statement: a plain reading panel over a dimmed page */
+#statement { width: min(100% - 32px, 760px); height: auto; max-height: calc(100dvh - 48px); margin: auto; overflow: auto; border: 1px solid var(--ink); }
+#statement::backdrop { background: rgb(0 0 0 / .5); }
+.st-head { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px clamp(20px, 4vw, 40px); background: var(--white); border-bottom: 1px solid var(--line); }
+.st-head h2 { font-size: 1.375rem; font-weight: 600; }
+.st-head .x { margin-inline-end: -10px; }
+.st-body { display: grid; gap: 14px; padding: 24px clamp(20px, 4vw, 40px) 36px; color: var(--grey); line-height: 1.6; }
+.st-body h3 { margin-top: 12px; color: var(--ink); font-size: 1.0625rem; font-weight: 600; }
+.st-body ul { display: grid; gap: 8px; padding-inline-start: 1.2em; }
+
+/* the accessibility menu's settings */
+html.a11y-contrast { --ink: #000000; --grey: #000000; --muted: #000000; --line: #000000; --panel: #ffffff; --foot: #000000; --foot-muted: #ffffff; }
+html.a11y-contrast :is(.mat, .mat-lg, .cards li, .signup, .info) { box-shadow: inset 0 0 0 1px #000000; }
+html.a11y-contrast :is(.slide, .band)::after { background: rgb(0 0 0 / .66); }
+html.a11y-contrast :is(.field input, .field select, .field textarea) { border-color: #000000; }
+html.a11y-contrast :is(.fav-btn, .item .thumb, .cert-art) { box-shadow: inset 0 0 0 1px #000000; }
+html.a11y-readable { --sans: Arial, "Arial Hebrew", "Noto Sans Hebrew", sans-serif; --serif: var(--sans); }
+html.a11y-readable body { letter-spacing: .03em; word-spacing: .12em; }
+html.a11y-readable :is(p, dd, li, label, .st-body) { line-height: 1.75; }
+html.a11y-links :is(a, .c-title button, .detail, .go, .sheet-nav button, .rooms-pick button, .foot-base button) {
+  background-color: #ffe94d !important; color: #000000 !important; text-decoration: underline 2px !important; text-underline-offset: 4px;
+}
+html.a11y-still { scroll-behavior: auto; }
+html.a11y-still *, html.a11y-still *::before, html.a11y-still *::after { transition: none !important; animation: none !important; }
+html.a11y-still :is(.slide > img, .slide > video, .band.rv > img) { transform: scale(var(--zoom, 1.5)); }
+html.a11y-still .mat:hover img { transform: none !important; }
+html.a11y-still .rv, html.a11y-still .band.rv .band-text > * { opacity: 1; transform: none; }
+@media print {
+  .rv, .band.rv .band-text > *, .js .mat img { opacity: 1 !important; transform: none !important; }
+  .hdr, .hero-bar, .skip { position: static; }
+}
+
+@media (max-width: 1080px) {
+  .info .wrap { grid-template-columns: minmax(0, 1fr); }
+  .info .line-btn { justify-self: start; }
+  .foot-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .foot-cols > :last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  :root { --top: 56px; --nav: 48px; }
+  .hdr-nav ul { justify-content: flex-start; gap: 28px; padding-inline: var(--gutter); overflow-x: auto; scrollbar-width: none; }
+  .hdr-nav ul::-webkit-scrollbar { display: none; }
+  .hdr-btn .t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hdr-view { display: none; }
+  .hdr-end { gap: 2px; }
+  .hdr-btn { position: relative; justify-content: center; min-width: 40px; }
+  .hdr-btn .n { position: absolute; top: 5px; inset-inline-end: 0; min-width: 16px; height: 16px; padding: 0 4px; font-size: 0.6875rem; }
+  .hdr-tools { gap: 12px; }
+  .hdr-a11y span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .bio, .contact { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .sheet-body { grid-template-columns: minmax(0, 1fr); height: auto; padding-inline: var(--gutter); gap: 0; }
+  dialog { overflow: auto; }
+  .sheet-text { overflow: visible; padding-top: 24px; }
+  .zoom img { max-height: 62dvh; }
+  .stage { width: 100%; }
+}
+@media (max-width: 700px) {
+  .info .wrap { gap: 22px; padding-block: 32px; }
+  .info dl { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .row.two { flex-direction: column; align-items: center; gap: clamp(64px, 7vw, 104px); }
+  .row.two .art { flex: none; width: min(100%, 444px); }
+  .process dl { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .process dd { margin-bottom: 16px; }
+  .foot-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .mark { font-size: 1.0625rem; letter-spacing: .26em; margin-right: -.26em; }
+  .floats { bottom: 14px; inset-inline-end: 14px; gap: 8px; }
+  .float { width: 44px; height: 44px; }
+}
+@media (max-width: 600px) {
+  #tour .sheet-head { grid-template-columns: minmax(0, 1fr) auto; }
+  #tour .sheet-head .mark { display: none; }
+  #tour .sheet-head .x { grid-column: 2; }
+}
+@media (max-width: 420px) {
+  .hdr .mark { font-size: 1rem; letter-spacing: .2em; margin-right: -.2em; }
+  .hdr-tools { gap: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+  .slide > img, .slide > video, .band.rv > img { transform: scale(var(--zoom, 1.5)); }
+  .mat:hover img { transform: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דלגו לתוכן העיקרי</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></symbol>
+  <symbol id="i-arrow-l" viewBox="0 0 24 24"><path d="M20 12H4m6-6l-6 6 6 6"/></symbol>
+  <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h16m-6-6l6 6-6 6"/></symbol>
+  <symbol id="i-access" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="6.8" r="1.4" fill="currentColor" stroke="none"/><path d="M6.8 9.6l5.2 1.1 5.2-1.1M12 10.7v3.6l-2.6 4.6M12 14.3l2.6 4.6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2zM9 8V6.5a3 3 0 016 0V8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0112 7.3a4.2 4.2 0 017.5 2.5C19.5 15.4 12 20 12 20z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4m-4 4l4-4 4 4M6 12v8h12v-8"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6l6-6 6 6"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A8 8 0 1112 20a8 8 0 01-3.9-1z"/><path d="M9.2 8.6c0 3.4 2.8 6.2 6.2 6.2l.9-1.6-2-.9-.8.8a4.3 4.3 0 01-2.6-2.6l.8-.8-.9-2z"/></symbol>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-top">
+    <div class="hdr-tools">
+      <a class="hdr-lang" href="en/index.html" lang="en" hreflang="en">English</a>
+      <button class="hdr-a11y" type="button" id="a11y-btn" aria-expanded="false" aria-controls="a11y-panel"><svg class="ico" aria-hidden="true"><use href="#i-access"/></svg><span>נגישות</span></button>
+      <div class="a11y-panel" id="a11y-panel" role="group" aria-labelledby="a11y-h" hidden>
+        <h2 id="a11y-h">תפריט נגישות</h2>
+        <div class="a11y-size">
+          <button type="button" id="a11y-minus">הקטנת טקסט −</button>
+          <output id="a11y-size" aria-live="polite">100%</output>
+          <button type="button" id="a11y-plus">הגדלת טקסט +</button>
+        </div>
+        <ul>
+          <li><button class="a11y-opt" type="button" data-a11y="contrast" aria-pressed="false">ניגודיות גבוהה</button></li>
+          <li><button class="a11y-opt" type="button" data-a11y="readable" aria-pressed="false">גופן קריא וריווח</button></li>
+          <li><button class="a11y-opt" type="button" data-a11y="links" aria-pressed="false">הדגשת קישורים</button></li>
+          <li><button class="a11y-opt" type="button" data-a11y="still" aria-pressed="false">עצירת אנימציות</button></li>
+        </ul>
+        <div class="a11y-foot">
+          <button type="button" id="a11y-reset">איפוס</button>
+          <button type="button" data-statement>הצהרת נגישות</button>
+        </div>
+      </div>
+    </div>
+    <a class="mark" href="#" dir="ltr"><span lang="en">Tovi Katz</span><span class="sr">, לראש העמוד</span></a>
+    <div class="hdr-end">
+      <button class="hdr-btn" type="button" id="fav-open" aria-label="האוסף שלי"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><span class="t">האוסף שלי</span><span class="n" id="fav-count" aria-hidden="true"></span></button>
+      <button class="hdr-btn" type="button" id="cart-open" aria-label="סל הקניות"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg><span class="t">סל הקניות</span><span class="n" id="cart-count" aria-hidden="true"></span></button>
+      <button class="hdr-btn hdr-view" type="button" data-inquire=""><span class="t">צפייה פרטית</span><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></button>
+    </div>
+  </div>
+  <nav class="hdr-nav" aria-label="ניווט ראשי">
+    <ul>
+      <li><a href="#works">יצירות</a></li>
+      <li><button type="button" data-tour>סיור מודרך</button></li>
+      <li><a href="#story">הסיפור</a></li>
+      <li><a href="#artist">האמנית</a></li>
+      <li><a href="#collectors">לאספנים</a></li>
+      <li><a href="#contact">צפייה פרטית</a></li>
+      <li><a href="#list">רשימת האספנים</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+<h1 class="sr">טובי כץ, ציורים מקוריים</h1>
+<section aria-label="יצירות נבחרות" aria-roledescription="קרוסלה">
+  <div class="hero" id="hero">
+  <div class="slide on" role="group" aria-roledescription="שקופית" aria-label="1 מתוך 3" style="--pos: 50% 50%; --zoom: 1">
+    <video id="hero-video" muted loop playsinline preload="auto" poster="images/video/hero-loop-poster.jpg" aria-hidden="true"><source src="images/video/hero-loop.mp4" type="video/mp4"></video>
+    <div class="slide-text">
+      <p class="title">טובי כץ</p>
+      <p class="sub">אור, צבע ומשמעות</p>
+      <p class="meta">גלריית אמנות מקורית · יצירות יחידות</p>
+      <a class="go" href="#works">לצפייה באוסף היצירות</a>
+    </div>
+    <a class="detail" href="#works">צילום מקרוב: תקיעת שופר, קריעת ים סוף, חשיבה יוצרת מציאות</a>
+    <button class="vid-toggle" type="button" id="vid-toggle" aria-label="השהיית הווידאו"><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg></button>
+  </div>
+  <div class="slide" role="group" aria-roledescription="שקופית" aria-label="2 מתוך 3" style="--pos: 94% 45%; --zoom: 1.6" inert>
+    <img src="images/v2/kriyat-yam-suf-2-1600.webp" srcset="images/v2/kriyat-yam-suf-2-1200.webp 1200w, images/v2/kriyat-yam-suf-2-1600.webp 1600w, images/v2/kriyat-yam-suf-2-2000.webp 2000w" sizes="100vw" width="2000" height="1316" alt="פרט מתוך קריעת ים סוף 2: קריעת ים סוף 2, ציור מקורי של הים הנבקע לשני קירות כחולים ושביל זהב בתווך" loading="lazy">
+    <div class="slide-text">
+      <h2 class="title">קריעת ים סוף 2</h2>
+      <p class="sub">2026</p>
+      <p class="meta">אקרילי על קנבס, 120 × 80 ס״מ</p>
+      <button class="go" type="button" data-open="9">לפרטי היצירה</button>
+    </div>
+    <button class="detail" type="button" data-open="9">פרט מתוך: קריעת ים סוף 2, 2026</button>
+  </div>
+  <div class="slide" role="group" aria-roledescription="שקופית" aria-label="3 מתוך 3" style="--pos: 50% 100%; --zoom: 1.0" inert>
+    <img src="images/v2/sea-and-sky-1600.webp" srcset="images/v2/sea-and-sky-1200.webp 1200w, images/v2/sea-and-sky-1600.webp 1600w, images/v2/sea-and-sky-2000.webp 2000w" sizes="100vw" width="2000" height="1390" alt="פרט מתוך ים ושמים: ים ושמים, ציור מקורי של ים כחול מתחת לשמי עננים ושמש" loading="lazy">
+    <div class="slide-text">
+      <h2 class="title">ים ושמים</h2>
+      <p class="sub">2026</p>
+      <p class="meta">אקרילי על קנבס, 100 × 70 ס״מ</p>
+      <button class="go" type="button" data-open="8">לפרטי היצירה</button>
+    </div>
+    <button class="detail" type="button" data-open="8">פרט מתוך: ים ושמים, 2026</button>
+  </div>
+  </div>
+  <div class="hero-bar">
+    <button class="arrow" type="button" id="prev" aria-label="השקופית הקודמת"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+    <div class="track" id="track" aria-hidden="true"><span></span></div>
+    <button class="arrow" type="button" id="next" aria-label="השקופית הבאה"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+    <p class="sr" id="slide-status" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="info" aria-label="פרטים">
+  <div class="wrap">
+    <dl>
+      <div><dt>היצירות</dt><dd>ציורים מקוריים, 2026<br>כל יצירה יחידה, חתומה ומלווה בתעודת מקוריות</dd></div>
+      <div><dt>טכניקה</dt><dd>אקרילי על קנבס<br>שכבות צבע ומרקם בעבודת יד</dd></div>
+      <div><dt>צפייה פרטית</dt><dd>בסטודיו, בתיאום מראש<br><a class="u" id="wa-info" href="#" target="_blank" rel="noopener">וואטסאפ <span class="ltr">054-903-2439</span></a></dd></div>
+    </dl>
+    <button class="line-btn" type="button" data-inquire="">תיאום צפייה פרטית</button>
+  </div>
+</section>
+
+<section class="intro" aria-label="על היצירות">
+  <p class="lead">כל יצירה שלי נולדת מתוך השראה ורעיון מעולמות היהדות והחסידות, ומקבלת ביטוי דרך צבע, שכבות של צבע אקרילי, מרקמים ועבודת יד מוקפדת.</p>
+  <div class="body">
+    <p>כל ציור הוא יצירה חד פעמית, המחברת בין אמנות, רגש ומשמעות, ומכניסה לחלל יופי עם עומק וסיפור.</p>
+    <p>לחצו על יצירה כדי לראות את פרטיה, להתקרב אל המרקם ולראות איך היא נראית על קיר בבית.</p>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="works-h">
+  <div class="wrap">
+    <h2 class="h-sec" id="works-h">יצירות</h2>
+    <div class="works-bar">
+      <div class="filters" role="group" aria-label="סינון יצירות">
+        <button type="button" data-filter="all" aria-pressed="true">כל היצירות</button>
+        <button type="button" data-filter="available" aria-pressed="false">זמין לרכישה</button>
+        <button type="button" data-filter="sold" aria-pressed="false">באוסף פרטי</button>
+      </div>
+      <button class="line-btn" type="button" data-tour>סיור מודרך בגלריה</button>
+    </div>
+    <p class="works-empty" id="works-empty" hidden>אין יצירות בקטגוריה זו כרגע.</p>
+    <div class="rows">
+<div class="row one land">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="0" aria-label="פרטים: קריעת ים סוף"><img src="images/v2/kriyat-yam-suf-800.webp" srcset="images/v2/kriyat-yam-suf-480.webp 480w, images/v2/kriyat-yam-suf-800.webp 800w, images/v2/kriyat-yam-suf-1200.webp 1200w, images/v2/kriyat-yam-suf-1600.webp 1600w" sizes="(max-width: 860px) 80vw, 640px" width="2400" height="1671" alt="קריעת ים סוף, ציור מקורי בגווני כחול, לבן וזהב" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="kriat" aria-pressed="false" aria-label="סימון כמועדפת: קריעת ים סוף"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="0">קריעת ים סוף</button></p><p>2026</p><p class="c-price">12,000 ₪</p></figcaption>
+</figure>
+</div>
+<div class="row two">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="1" aria-label="פרטים: בית המקדש"><img src="images/v3/beit-hamikdash-clouds-800.webp" srcset="images/v3/beit-hamikdash-clouds-480.webp 480w, images/v3/beit-hamikdash-clouds-800.webp 800w, images/v3/beit-hamikdash-clouds-1200.webp 1200w, images/v3/beit-hamikdash-clouds-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="1396" height="2000" alt="בית המקדש, ציור מקורי של בית המקדש בין עננים בגווני כחול, לבן וזהב" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="beitClouds" aria-pressed="false" aria-label="סימון כמועדפת: בית המקדש"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="1">בית המקדש</button></p><p>2026</p><p class="c-price">14,000 ₪</p></figcaption>
+</figure>
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="2" aria-label="פרטים: בית מקדש חלומי"><img src="images/v2/beit-mikdash-colorful-clouds-800.webp" srcset="images/v2/beit-mikdash-colorful-clouds-480.webp 480w, images/v2/beit-mikdash-colorful-clouds-800.webp 800w, images/v2/beit-mikdash-colorful-clouds-1200.webp 1200w, images/v2/beit-mikdash-colorful-clouds-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="1601" height="2000" alt="בית מקדש חלומי, ציור מקורי של בית המקדש מתחת לשמי עננים צבעוניים" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="beitColorful" aria-pressed="false" aria-label="סימון כמועדפת: בית מקדש חלומי"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="2">בית מקדש חלומי</button></p><p>2026</p><p class="c-price">13,500 ₪</p></figcaption>
+</figure>
+</div>
+<div class="row one wide">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="3" aria-label="פרטים: הכותל (שלושה חלקים)"><img src="images/v2/hakotel-triptych-800.webp" srcset="images/v2/hakotel-triptych-480.webp 480w, images/v2/hakotel-triptych-800.webp 800w, images/v2/hakotel-triptych-1200.webp 1200w, images/v2/hakotel-triptych-1600.webp 1600w" sizes="(max-width: 1100px) 88vw, 880px" width="2000" height="638" alt="הכותל, ציור מקורי בשלושה חלקים של אבני הכותל" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="hakotel" aria-pressed="false" aria-label="סימון כמועדפת: הכותל (שלושה חלקים)"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="3">הכותל (שלושה חלקים)</button></p><p>2026</p><p class="c-price">16,000 ₪</p></figcaption>
+</figure>
+</div>
+<div class="row two">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="4" aria-label="פרטים: התבודדות ביער"><img src="images/v2/hitbodedut-forest-800.webp" srcset="images/v2/hitbodedut-forest-480.webp 480w, images/v2/hitbodedut-forest-800.webp 800w, images/v2/hitbodedut-forest-1200.webp 1200w, images/v2/hitbodedut-forest-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="1505" height="2000" alt="התבודדות ביער, ציור מקורי של דמות בטלית בשביל יער צבעוני" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="hitbodedut" aria-pressed="false" aria-label="סימון כמועדפת: התבודדות ביער"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="4">התבודדות ביער</button></p><p>2026</p><p class="c-price">9,500 ₪</p></figcaption>
+</figure>
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="5" aria-label="פרטים: תקיעת שופר"><img src="images/v2/tekiat-shofar-800.webp" srcset="images/v2/tekiat-shofar-480.webp 480w, images/v2/tekiat-shofar-800.webp 800w, images/v2/tekiat-shofar-1200.webp 1200w, images/v2/tekiat-shofar-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="1484" height="2000" alt="תקיעת שופר, ציור מקורי של דמות בטלית תוקעת בשופר וסביבה גלי צבע" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="shofar" aria-pressed="false" aria-label="סימון כמועדפת: תקיעת שופר"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="5">תקיעת שופר</button></p><p>2026</p><p class="c-price">9,500 ₪</p></figcaption>
+</figure>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="story" aria-labelledby="story-h">
+  <img src="images/v2/kriyat-yam-suf-1600.webp" srcset="images/v2/kriyat-yam-suf-1200.webp 1200w, images/v2/kriyat-yam-suf-1600.webp 1600w, images/v2/kriyat-yam-suf-2000.webp 2000w" sizes="100vw" width="2400" height="1671" alt="" loading="lazy">
+  <div class="band-text">
+    <h2 id="story-h">האמנות בלהאמין</h2>
+    <p>על היצירה קריעת ים סוף</p>
+    <button class="go" type="button" data-open="0" data-story>לקריאת הסיפור</button>
+  </div>
+</section>
+
+<section class="works" aria-label="יצירות נוספות">
+  <div class="wrap">
+    <div class="rows">
+<div class="row two">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="6" aria-label="פרטים: חשיבה יוצרת מציאות"><img src="images/v2/thought-creates-reality-800.webp" srcset="images/v2/thought-creates-reality-480.webp 480w, images/v2/thought-creates-reality-800.webp 800w, images/v2/thought-creates-reality-1200.webp 1200w, images/v2/thought-creates-reality-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="2000" height="1923" alt="חשיבה יוצרת מציאות, ציור מקורי של עץ שחציו חשוף וחציו פורח בצבעים" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="thought" aria-pressed="false" aria-label="סימון כמועדפת: חשיבה יוצרת מציאות"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="6">חשיבה יוצרת מציאות</button></p><p>2026</p><p class="c-price">8,000 ₪</p></figcaption>
+</figure>
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="7" aria-label="פרטים: ים ושקיעה וורודה"><img src="images/v2/sea-pink-sunset-800.webp" srcset="images/v2/sea-pink-sunset-480.webp 480w, images/v2/sea-pink-sunset-800.webp 800w, images/v2/sea-pink-sunset-1200.webp 1200w, images/v2/sea-pink-sunset-1600.webp 1600w" sizes="(max-width: 700px) 70vw, 340px" width="2000" height="1989" alt="ים ושקיעה וורודה, ציור מקורי של ים כהה מתחת לשמי עננים ואופק ורוד" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="seaPink" aria-pressed="false" aria-label="סימון כמועדפת: ים ושקיעה וורודה"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="7">ים ושקיעה וורודה</button></p><p>2026</p><p class="c-price">8,000 ₪</p></figcaption>
+</figure>
+</div>
+<div class="row one land">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="8" aria-label="פרטים: ים ושמים"><img src="images/v2/sea-and-sky-800.webp" srcset="images/v2/sea-and-sky-480.webp 480w, images/v2/sea-and-sky-800.webp 800w, images/v2/sea-and-sky-1200.webp 1200w, images/v2/sea-and-sky-1600.webp 1600w" sizes="(max-width: 860px) 80vw, 640px" width="2000" height="1390" alt="ים ושמים, ציור מקורי של ים כחול מתחת לשמי עננים ושמש" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="seaSky" aria-pressed="false" aria-label="סימון כמועדפת: ים ושמים"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="8">ים ושמים</button></p><p>2026</p><p class="c-price">12,000 ₪</p></figcaption>
+</figure>
+</div>
+<div class="row one land">
+<figure class="art" data-status="available">
+  <button class="mat" type="button" data-open="9" aria-label="פרטים: קריעת ים סוף 2"><img src="images/v2/kriyat-yam-suf-2-800.webp" srcset="images/v2/kriyat-yam-suf-2-480.webp 480w, images/v2/kriyat-yam-suf-2-800.webp 800w, images/v2/kriyat-yam-suf-2-1200.webp 1200w, images/v2/kriyat-yam-suf-2-1600.webp 1600w" sizes="(max-width: 860px) 80vw, 640px" width="2000" height="1316" alt="קריעת ים סוף 2, ציור מקורי של הים הנבקע לשני קירות כחולים ושביל זהב בתווך" loading="lazy"></button>
+  <button class="fav-btn" type="button" data-fav="kriat2" aria-pressed="false" aria-label="סימון כמועדפת: קריעת ים סוף 2"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></button>
+  <figcaption><p class="c-artist">טובי כץ</p><p class="c-title"><button type="button" data-open="9">קריעת ים סוף 2</button></p><p>2026</p><p class="c-price">15,000 ₪</p></figcaption>
+</figure>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="artist" aria-labelledby="artist-h">
+  <div class="wrap">
+    <h2 class="h-sec" id="artist-h">על האמנית</h2>
+    <div class="bio">
+      <figure>
+        <img src="images/v1/tovi-katz-portrait-tall-480.webp" width="480" height="792" alt="טובי כץ, האמנית" loading="lazy">
+        <figcaption aria-hidden="true">טובי כץ, האמנית</figcaption>
+      </figure>
+      <div class="bio-text">
+        <p>האמנות שלי שואבת השראה מעולם היהדות, מתורת החסידות ומהרעיונות העמוקים שמלווים את חיי העם היהודי לאורך הדורות. עבורי, הציור הוא דרך לתת ביטוי חזותי לרעיונות, לסיפורים ולמסרים שנוגעים בנפש ומעוררים מחשבה.</p>
+        <p>כל יצירה מתחילה ברעיון או ברגע של השראה: פסוק מהתורה או רעיון מתורת החסידות. באמצעות צבעים, מרקמים, תנועה וסמלים, אני מבקשת להעניק לרעיונות הללו פרשנות אמנותית אישית ועכשווית.</p>
+        <p>אני אוהבת את האפשרות לחבר בין עולם הרוח לעולם החומר, בין רעיונות עמוקים לביטוי אמנותי חופשי, וליצור יצירות שיש בהן גם יופי חזותי וגם משמעות פנימית.</p>
+        <p>מבחינתי, ציור משמעותי הוא כזה שלא רק מושך את העין, אלא גם מצליח לגעת בלב, לעורר השראה ולהשאיר את הצופה עם מחשבה או תחושה שמלווה אותו גם לאחר שהמשיך הלאה.</p>
+      </div>
+    </div>
+    <div class="process">
+      <h2 class="h-sec">התהליך</h2>
+      <dl>
+        <dt>הקנבס</dt><dd>קנבס מתוח, מוכן לציור בסטודיו.</dd>
+        <dt>הצבע</dt><dd>צבעי אקרילי בגוונים עשירים, הנבחרים לכל יצירה.</dd>
+        <dt>השכבות</dt><dd>שכבות צבע ומרקם באקרילי, בעבודת יד איטית ומוקפדת.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="collectors" aria-labelledby="col-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h-sec" id="col-h">ליווי מלא, מהסטודיו עד הקיר</h2>
+      <span class="vr" aria-hidden="true"></span>
+      <button class="arrow-link" type="button" data-inquire="">לתיאום צפייה פרטית<svg class="ico" aria-hidden="true"><use href="#i-arrow-l"/></svg></button>
+    </div>
+    <ul class="cards">
+      <li><h3>תעודת מקוריות חתומה</h3><p>כל יצירה מלווה בתעודת מקוריות רשמית חתומה בידי האמנית, המפרטת את החומרים, המידות ומספר הרישום הקטלוגי.</p></li>
+      <li><h3>הדמיה וייעוץ בחלל הבית</h3><p>אפשרות להדמיה דיגיטלית מותאמת אישית על קיר ביתכם, או תיאום פגישת צפייה פרטית בסטודיו בטרם קבלת ההחלטה.</p></li>
+      <li><h3>אריזה מוקפדת ומשלוח בטוח</h3><p>כל יצירה נארזת בקפידה ובהגנה מלאה, והמשלוח מתואם אישית מול הסטודיו — בארץ ובעולם, בהתאם ליעד.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="contact" aria-labelledby="contact-h">
+  <div class="wrap contact">
+    <div>
+      <h2 class="h-sec" id="contact-h">צפייה פרטית ורכישה</h2>
+      <p class="note">בואו לראות את היצירה מקרוב. ביקורים בסטודיו בתיאום מראש בלבד. אפשר להתקשר או לכתוב בוואטסאפ — ונחזור אליכם אישית.</p>
+      <dl class="ways">
+        <dt>וואטסאפ</dt><dd><a class="u ltr" id="wa-contact" href="#" target="_blank" rel="noopener">054-903-2439</a></dd>
+        <dt>טלפון</dt><dd><a class="u ltr" href="tel:+972549032439">054-903-2439</a></dd>
+        <dt>דוא״ל</dt><dd><a class="u ltr" href="mailto:elisha770@gmail.com">elisha770@gmail.com</a></dd>
+      </dl>
+      <a class="line-btn" id="wa-visit" href="#" target="_blank" rel="noopener">תיאום צפייה בוואטסאפ</a>
+    </div>
+    <div class="signup" id="list">
+      <h2>רשימת האספנים</h2>
+      <p class="note">הצטרפו לרשימת האספנים של טובי כץ וקבלו ראשונים יצירות חדשות, לפני שהן מתפרסמות לכולם — בלי הצפה, רק כשבאמת יש חדש.</p>
+      <form id="list-form" novalidate>
+        <label class="field" for="lf-name">שם מלא<input type="text" id="lf-name" name="name" autocomplete="name" required aria-describedby="lf-msg"></label>
+        <label class="field" for="lf-contact">טלפון או דוא״ל<input type="text" id="lf-contact" name="contact" autocomplete="email" required aria-describedby="lf-msg"></label>
+        <label class="check" for="lf-ok"><input type="checkbox" id="lf-ok" name="ok" required aria-describedby="lf-msg"><span>אני מאשר/ת קבלת עדכונים על יצירות חדשות בוואטסאפ או בדוא״ל. אפשר להסיר בכל עת.</span></label>
+        <p class="form-msg" id="lf-msg" role="status" aria-live="polite"></p>
+        <button class="solid-btn" type="submit">הצטרפות לרשימת האספנים</button>
+        <p class="fine">ההצטרפות נשלחת בהודעת וואטסאפ מוכנה לסטודיו — אתם רק לוחצים ״שלח״. הפרטים נשמרים אצלנו בלבד.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-cols">
+    <nav aria-labelledby="f1"><h2 id="f1">האמנית</h2><ul><li><a href="#works">יצירות</a></li><li><a href="#story">הסיפור</a></li><li><a href="#artist">על האמנית</a></li><li><a href="#collectors">לאספנים</a></li></ul></nav>
+    <div><h2>יצירת קשר</h2><ul><li><a id="wa-foot" href="#" target="_blank" rel="noopener">וואטסאפ</a></li><li><a href="tel:+972549032439">טלפון <span class="ltr">054-903-2439</span></a></li><li><a href="mailto:elisha770@gmail.com">דוא״ל</a></li></ul></div>
+    <div><h2>עקבו</h2><ul><li><a href="https://www.instagram.com/myjewishperspective/" target="_blank" rel="noopener">אינסטגרם</a></li><li><a href="https://www.facebook.com/tovi.katz" target="_blank" rel="noopener">פייסבוק</a></li></ul></div>
+    <div><a class="white-btn" href="#list">הצטרפות לרשימת האספנים</a></div>
+  </div>
+  <div class="foot-base">
+    <div class="wrap">
+      <span class="mark" lang="en" dir="ltr">Tovi Katz</span>
+      <span>© <span id="yr">2026</span> כל הזכויות שמורות לאמנית</span>
+      <button type="button" data-statement>הצהרת נגישות</button>
+      <button type="button" id="share-site">שיתוף האתר</button>
+      <p class="foot-legal">אזהרה: כל שימוש בתמונות האתר ללא אישור בכתב — לרבות העתקה, הדפסה, פרסום או מכירה — יטופל באמצעים משפטיים, לרבות תביעה לפיצויים ללא הוכחת נזק עד 100,000 ₪ לכל הפרה, כקבוע בחוק.</p>
+    </div>
+  </div>
+</footer>
+
+<dialog id="sheet" aria-labelledby="s-title">
+  <p class="sr" aria-live="polite" data-announce></p>
+  <div class="sheet-head">
+    <span class="mark" lang="en" dir="ltr">Tovi Katz</span>
+    <button class="x" type="button" id="close" aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="sheet-body">
+    <div class="sheet-media">
+      <div class="mat-lg">
+        <div class="view" id="view-paint">
+          <div class="zoom" id="zoom"><img id="s-img" alt="" src="" draggable="false"><div class="lens" id="lens"></div></div>
+          <video id="s-video" muted loop playsinline hidden></video>
+        </div>
+        <div class="view" id="view-room" hidden>
+          <div class="stage" id="stage">
+            <img id="stage-room" src="images/rooms/living.webp" width="1600" height="1200" alt="סלון לדוגמה, והיצירה תלויה על הקיר">
+            <div class="art-on-wall" id="stage-art"><img id="stage-img" alt="" src=""></div>
+          </div>
+        </div>
+      </div>
+      <div class="media-bar">
+        <p class="hint-paint" id="hint-paint"><span class="hint-mouse">העבירו את העכבר על הציור כדי לראות את המרקם מקרוב. </span>לחיצה כפולה או צביטה להגדלה</p>
+        <div class="room-tools" id="rooms-pick" hidden>
+          <div class="rooms-pick" role="group" aria-label="בחירת חדר">
+            <button type="button" data-room="living" aria-pressed="true">סלון</button>
+            <button type="button" data-room="dining" aria-pressed="false">פינת אוכל</button>
+            <button type="button" data-room="stairs" aria-pressed="false">גרם מדרגות</button>
+            <button type="button" data-room="own" aria-pressed="false" hidden>הקיר שלי</button>
+          </div>
+          <label class="upload">העלו תמונה של הקיר שלכם<input type="file" id="room-file" accept="image/*"></label>
+          <label class="size" for="room-size">גודל היצירה<input type="range" id="room-size" min="50" max="160" step="5" value="100"></label>
+        </div>
+        <div class="media-acts">
+          <button class="line-btn" type="button" id="play-video" hidden>צפו ביצירה מקרוב</button>
+          <button class="line-btn" type="button" id="toggle-room">הדמיה על הקיר בבית</button>
+        </div>
+        <p class="room-note" id="room-note" hidden>היצירה מוצגת בגודלה האמיתי ביחס לחדר. אפשר לגרור אותה על הקיר ולשנות גודל במחוון. תמונה שתעלו נשארת במכשיר שלכם בלבד ואינה נשלחת אלינו.</p>
+      </div>
+    </div>
+    <div class="sheet-text" id="sheet-text">
+      <p class="s-artist">טובי כץ</p>
+      <h2 id="s-title"></h2>
+      <p class="s-latin" lang="en" id="s-latin"></p>
+      <ul class="s-lines">
+        <li id="s-year"></li>
+        <li id="s-tech"></li>
+        <li id="s-dims"></li>
+        <li id="s-ed"></li>
+        <li id="s-price"></li>
+      </ul>
+      <div class="acts">
+        <button class="solid-btn" type="button" id="s-cart">הוספה לסל</button>
+        <button class="line-btn" type="button" id="s-inquire">תיאום צפייה פרטית</button>
+      </div>
+      <div class="links">
+        <button type="button" id="s-fav" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><span>הוספה לאוסף שלי</span></button>
+        <button type="button" id="s-cert">תעודת מקוריות</button>
+        <button type="button" id="s-share"><svg class="ico" aria-hidden="true"><use href="#i-share"/></svg>שיתוף היצירה</button>
+        <a id="s-mail" href="#">שליחת מייל</a>
+      </div>
+      <p class="s-desc" id="s-desc"></p>
+      <div class="story" id="s-story"></div>
+      <p class="s-copy">© טובי כץ</p>
+      <div class="sheet-nav">
+        <button type="button" id="s-prev"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg>היצירה הקודמת</button>
+        <button type="button" id="s-next">היצירה הבאה<svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="statement" aria-labelledby="st-h">
+  <div class="st-head">
+    <h2 id="st-h">הצהרת נגישות</h2>
+    <button class="x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="st-body">
+    <p>גלריית טובי כץ רואה חשיבות רבה במתן שירות שוויוני לכלל הציבור, ופועלת להנגשת האתר לאנשים עם מוגבלות בהתאם לחוק שוויון זכויות לאנשים עם מוגבלות, התשנ"ח-1998, ולתקנות שהותקנו מכוחו.</p>
+    <h3>רמת הנגישות באתר</h3>
+    <p>האתר הונגש בהתאם לתקן הישראלי ת"י 5568 ברמת AA, המבוסס על הנחיות WCAG 2.0 הבין־לאומיות. ההצהרה עודכנה לאחרונה ב־22 בדצמבר 2026.</p>
+    <h3>התאמות הנגישות שבוצעו</h3>
+    <ul>
+      <li>ניווט מלא באמצעות מקלדת, כולל סימון ברור של הרכיב שבמוקד וקישור לדילוג לתוכן העיקרי.</li>
+      <li>טקסט חלופי לתמונות הציורים ותיאור מילולי של כל יצירה.</li>
+      <li>ניגודיות צבעים העומדת בדרישות התקן.</li>
+      <li>מבנה כותרות סדור, הגדרת שפת העמוד וכיוון הקריאה בעברית ובאנגלית.</li>
+      <li>תוויות ברורות לשדות הטפסים והודעות שגיאה מוקראות.</li>
+      <li>אפשרות להגדיל את הטקסט בדפדפן עד 200% ללא אובדן תוכן.</li>
+      <li>הפחתת תנועה ואנימציות למי שהגדיר זאת במערכת ההפעלה.</li>
+      <li>תפריט נגישות: הגדלת טקסט, ניגודיות גבוהה, גופן קריא וריווח, הדגשת קישורים ועצירת אנימציות. הבחירה נשמרת במכשיר.</li>
+      <li>מעבר בין היצירות באמצעות חצים ומקלדת; סגירת תצוגת היצירה במקש Esc.</li>
+      <li>קישורים הנפתחים בחלון חדש מוכרזים לקוראי מסך.</li>
+    </ul>
+    <p>באתר אין תוכן קולי; סרטון הפתיחה מוצג ללא קול, אפשר לעצור אותו בכפתור, וכל המידע מוצג גם בטקסט.</p>
+    <h3>מגבלות ידועות</h3>
+    <p>הזכוכית המגדלת לצפייה במרקם, והזזת היצירה על הקיר בהדמיה, פועלות בעכבר ובמגע בלבד; התוכן שלהן מתואר גם בטקסט של כל יצירה. אנו ממשיכים לשפר את נגישות האתר. אם נתקלתם בתוכן שאינו נגיש, נשמח שתעדכנו אותנו ונטפל בכך בהקדם. ניתן לקבל כל מידע מהאתר גם בדרך חלופית — בטלפון או בוואטסאפ.</p>
+    <h3>פנייה בנושא נגישות</h3>
+    <p>לדיווח על בעיית נגישות או לבקשת התאמה, ניתן לפנות אלינו בטלפון או בוואטסאפ: <a class="u ltr" href="tel:+972549032439">054-903-2439</a>, או בדוא"ל: <a class="u ltr" href="mailto:elisha770@gmail.com">elisha770@gmail.com</a>. נשתדל להשיב ולטפל בפנייה בהקדם האפשרי.</p>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="cart" aria-labelledby="cart-h">
+  <p class="sr" aria-live="polite" data-announce></p>
+  <div class="dr-head"><h2 id="cart-h">סל הקניות</h2><button class="x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="dr-body">
+    <p class="dr-sub">יצירות מקוריות יחידות — כל יצירה קיימת בעותק אחד בלבד</p>
+    <ul class="items" id="cart-items"></ul>
+    <p class="empty-note" id="cart-empty">הסל ריק. הוסיפו יצירה שאהבתם, והיא תחכה לכם כאן.</p>
+    <div class="dr-foot" id="cart-foot">
+      <p class="total"><span>סך הכול</span><span id="cart-sum"></span></p>
+      <button class="solid-btn" type="button" id="cart-checkout">השלמת רכישה בוואטסאפ</button>
+      <p class="dr-note">הרכישה מושלמת אישית מול הסטודיו בוואטסאפ — תשלום, משלוח מתואם אישית ותעודת מקוריות חתומה. אין חיוב באתר.</p>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="favs" aria-labelledby="favs-h">
+  <p class="sr" aria-live="polite" data-announce></p>
+  <div class="dr-head"><h2 id="favs-h">האוסף שלי</h2><button class="x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="dr-body">
+    <p class="dr-sub">היצירות שסימנתם בלב</p>
+    <ul class="items" id="fav-items"></ul>
+    <p class="empty-note" id="fav-empty">עדיין לא סימנתם יצירות. לחצו על הלב שליד ציור שאהבתם, והוא יחכה לכם כאן.</p>
+    <div class="dr-foot" id="fav-foot">
+      <button class="solid-btn" type="button" id="fav-send">שליחת האוסף לסטודיו בוואטסאפ</button>
+      <button class="line-btn" type="button" id="fav-share">שיתוף האוסף</button>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal cert" id="cert" aria-labelledby="cert-h">
+  <button class="x cert-x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <div class="cert-sheet">
+    <p class="mark" lang="en" dir="ltr">Tovi Katz</p>
+    <h2 id="cert-h">תעודת מקוריות</h2>
+    <div class="cert-art"><img id="cert-img" alt="" src=""></div>
+    <p class="cert-title" id="cert-title"></p>
+    <p class="cert-meta" id="cert-meta"></p>
+    <div class="cert-foot">
+      <div class="cert-sig"><span>האמנית</span><strong>טובי כץ</strong></div>
+      <div class="cert-qr"><svg id="cert-qr" role="img" aria-labelledby="cert-qr-note"></svg><span id="cert-qr-note">סרקו לצפייה ביצירה באתר</span></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="modal" id="inquiry" aria-labelledby="inq-h">
+  <div class="dr-head"><h2 id="inq-h">תיאום צפייה פרטית</h2><button class="x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+  <div class="dr-body">
+    <form id="inq-form" novalidate>
+      <p class="dr-sub">פנייה אישית לסטודיו — בלי התחייבות</p>
+      <label class="field" for="f-work">יצירה נבחרת<select id="f-work" name="work"><option value="">צפייה כללית באוסף</option></select></label>
+      <label class="field" for="f-name">שם מלא<input type="text" id="f-name" name="name" autocomplete="name" placeholder="השם שלכם" required aria-describedby="f-msg"></label>
+      <label class="field" for="f-contact">טלפון או כתובת דוא״ל<input type="text" id="f-contact" name="contact" autocomplete="email" placeholder="איך נחזור אליכם?" required aria-describedby="f-msg"></label>
+      <label class="field" for="f-notes">הערות או בקשה להדמיה בחלל<textarea id="f-notes" name="notes" rows="3" placeholder="למשל: אשמח לראות הדמיה של היצירה על קיר הסלון"></textarea></label>
+      <p class="form-msg" id="f-msg" role="status" aria-live="polite"></p>
+      <div class="form-acts"><button class="solid-btn" type="submit">שליחת פנייה אישית</button><button class="line-btn" type="button" data-close>ביטול</button></div>
+      <p class="dr-note">השליחה פותחת הודעת וואטסאפ מוכנה לסטודיו (<span class="ltr">054-903-2439</span>) עם פרטי הפנייה — אתם רק לוחצים ״שלח״.</p>
+    </form>
+    <div class="inq-sent" id="inq-sent" hidden>
+      <h3 tabindex="-1" id="sent-h">הפנייה מוכנה לשליחה</h3>
+      <p id="sent-text"></p>
+      <div class="form-acts"><a class="solid-btn" id="sent-wa" href="#" target="_blank" rel="noopener">שליחה בוואטסאפ</a><a class="line-btn" id="sent-mail" href="#">שליחה בדוא״ל</a></div>
+    </div>
+  </div>
+</dialog>
+
+<dialog id="tour" aria-labelledby="tour-title">
+  <p class="sr" aria-live="polite" data-announce></p>
+  <div class="sheet-head">
+    <p class="tour-of" id="tour-of" aria-live="polite"></p>
+    <span class="mark" lang="en" dir="ltr">Tovi Katz</span>
+    <button class="x" type="button" data-close aria-label="סגירה"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="sheet-body">
+    <div class="sheet-media"><div class="mat-lg" id="tour-mat"><img id="tour-img" alt="" src=""><video id="tour-video" muted loop playsinline hidden></video></div></div>
+    <div class="sheet-text" id="tour-text">
+      <p class="s-artist">טובי כץ</p>
+      <h2 id="tour-title"></h2>
+      <p class="tour-meta" id="tour-meta"></p>
+      <div class="story" id="tour-story"></div>
+      <div class="acts">
+        <button class="solid-btn" type="button" id="tour-cart">הוספה לסל</button>
+        <button class="line-btn" type="button" id="tour-open">לכל הפרטים</button>
+      </div>
+      <div class="links">
+        <button type="button" id="tour-play" hidden><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span>צפו ביצירה מקרוב</span></button>
+        <button type="button" id="tour-fav" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg><span>הוספה לאוסף שלי</span></button>
+      </div>
+      <div class="sheet-nav">
+        <button type="button" id="tour-prev"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg>היצירה הקודמת</button>
+        <button type="button" id="tour-next">היצירה הבאה<svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="floats">
+  <button class="float off" type="button" id="top-float" aria-label="חזרה לתחילת העמוד"><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg></button>
+  <a class="float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="הוואטסאפ של טובי, 054-903-2439"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+<p class="sr" id="announce" aria-live="polite"></p>
+
+<script>
+var WORKS = [{"key": "kriat", "base": "images/v2/kriyat-yam-suf", "title": "קריעת ים סוף", "latin": "Kriyat Yam Suf (The Splitting of the Sea)", "alt": "קריעת ים סוף, ציור מקורי בגווני כחול, לבן וזהב", "year": "2026", "tech": "אקרילי על קנבס", "dims": "100 × 70 ס״מ", "dimsFull": "100 × 70 ס״מ (39.4 × 27.6 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "12,000 ₪", "desc": "אקרילי על קנבס בגווני כחול, לבן וזהב. הים נבקע לשני קירות של תנועה, ובתווך — שביל אור אחד, ועם שלם הולך בו.", "storyTitle": "האמנות בלהאמין", "story": ["„בכל דור ודור חייב אדם לראות את עצמו כאילו הוא יצא ממצרים“ — איך קריעת ים סוף קשורה אלינו בכל רגע?", "יש עניין לעצור, להתבונן ולראות איפה ה„מצרים“ האישיים שלי. כשמשה רבנו התפלל לקב״ה שיציל אותם, הקב״ה ענה: „מה תצעק אלי, דבר אל בני ישראל וייסעו“, ורש״י מסביר שכבר אין הים עומד בפניהם.", "קריעת ים סוף מסמלת את היכולת של כל אחד מאיתנו לצאת מהמיצרים האישיים שלו — מהפחדים, מהמחשבות המגבילות ומהדברים שעוצרים אותנו מלממש את השליחות שלנו בעולם. הקב״ה נתן לנו את הכוח לפרוץ גבולות ולהאמין שגם הבלתי אפשרי יכול להפוך לאפשרי."], "w": 100, "h": 70, "iw": 2400, "ih": 1671, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%A7%D7%A8%D7%99%D7%A2%D7%AA%20%D7%99%D7%9D%20%D7%A1%D7%95%D7%A3%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-001", "url": "https://www.tovikatz.com/#work=kriat", "qr": [37, "M4 4h7v1h-7zM13 4h1v1h-1zM16 4h3v1h-3zM20 4h4v1h-4zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h3v1h-3zM18 5h2v1h-2zM22 5h3v1h-3zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM16 6h3v1h-3zM23 6h2v1h-2zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h3v1h-3zM17 7h4v1h-4zM22 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h1v1h-1zM18 8h2v1h-2zM21 8h3v1h-3zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM17 9h1v1h-1zM19 9h5v1h-5zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h3v1h-3zM16 11h4v1h-4zM21 11h2v1h-2zM24 11h1v1h-1zM4 12h3v1h-3zM8 12h5v1h-5zM14 12h2v1h-2zM18 12h1v1h-1zM20 12h7v1h-7zM30 12h1v1h-1zM4 13h2v1h-2zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 13h2v1h-2zM18 13h1v1h-1zM20 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM10 14h4v1h-4zM17 14h1v1h-1zM21 14h1v1h-1zM24 14h3v1h-3zM30 14h3v1h-3zM5 15h3v1h-3zM9 15h1v1h-1zM11 15h2v1h-2zM15 15h1v1h-1zM19 15h1v1h-1zM21 15h2v1h-2zM25 15h1v1h-1zM28 15h1v1h-1zM31 15h1v1h-1zM5 16h1v1h-1zM8 16h3v1h-3zM16 16h1v1h-1zM19 16h5v1h-5zM25 16h2v1h-2zM29 16h1v1h-1zM31 16h2v1h-2zM5 17h2v1h-2zM8 17h2v1h-2zM11 17h3v1h-3zM15 17h3v1h-3zM20 17h2v1h-2zM24 17h4v1h-4zM29 17h1v1h-1zM32 17h1v1h-1zM6 18h1v1h-1zM10 18h1v1h-1zM15 18h2v1h-2zM18 18h1v1h-1zM20 18h3v1h-3zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h1v1h-1zM31 18h2v1h-2zM4 19h1v1h-1zM6 19h1v1h-1zM8 19h2v1h-2zM12 19h3v1h-3zM16 19h3v1h-3zM21 19h4v1h-4zM26 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM15 20h1v1h-1zM18 20h1v1h-1zM21 20h1v1h-1zM25 20h3v1h-3zM29 20h1v1h-1zM31 20h2v1h-2zM5 21h3v1h-3zM11 21h1v1h-1zM13 21h1v1h-1zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM29 21h2v1h-2zM32 21h1v1h-1zM4 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM13 22h1v1h-1zM17 22h1v1h-1zM21 22h1v1h-1zM25 22h3v1h-3zM31 22h2v1h-2zM5 23h2v1h-2zM8 23h1v1h-1zM11 23h3v1h-3zM15 23h1v1h-1zM21 23h3v1h-3zM25 23h2v1h-2zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h2v1h-2zM14 24h1v1h-1zM16 24h1v1h-1zM19 24h3v1h-3zM24 24h5v1h-5zM12 25h1v1h-1zM15 25h3v1h-3zM20 25h1v1h-1zM23 25h2v1h-2zM28 25h1v1h-1zM30 25h3v1h-3zM4 26h7v1h-7zM12 26h1v1h-1zM14 26h3v1h-3zM18 26h1v1h-1zM21 26h1v1h-1zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h2v1h-2zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM16 27h7v1h-7zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h1v1h-1zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM12 28h2v1h-2zM15 28h1v1h-1zM18 28h2v1h-2zM21 28h1v1h-1zM24 28h5v1h-5zM31 28h2v1h-2zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM14 29h2v1h-2zM18 29h1v1h-1zM21 29h2v1h-2zM24 29h1v1h-1zM28 29h1v1h-1zM30 29h3v1h-3zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM17 30h1v1h-1zM21 30h2v1h-2zM27 30h3v1h-3zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h4v1h-4zM21 31h1v1h-1zM23 31h4v1h-4zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h3v1h-3zM16 32h1v1h-1zM19 32h3v1h-3zM23 32h7v1h-7zM31 32h2v1h-2z"], "video": ""}, {"key": "beitClouds", "base": "images/v3/beit-hamikdash-clouds", "title": "בית המקדש", "latin": "Beit HaMikdash", "alt": "בית המקדש, ציור מקורי של בית המקדש בין עננים בגווני כחול, לבן וזהב", "year": "2026", "tech": "אקרילי ועלי זהב על קנבס", "dims": "70 × 100 ס״מ", "dimsFull": "70 × 100 ס״מ (27.6 × 39.4 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "14,000 ₪", "desc": "בית המקדש מרחף מעל ים של עננים, באבן בהירה וזהב. שמי כחול רכים וקרני אור עוטפים אותו בשקט, כמו חזון שמחכה להתגשם.", "storyTitle": "מקדש שמיימי", "story": ["הציור הזה הוא חזון לעתיד לבוא — לראות את בית המקדש עם עלי זהב בכל יום בבית.", "זו השראה חיה: הגוונים והעננים משרים רוגע ושלווה, ובעיקר תקווה שתכף תכף משיח בא."], "w": 70, "h": 100, "iw": 1396, "ih": 2000, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%91%D7%99%D7%AA%20%D7%94%D7%9E%D7%A7%D7%93%D7%A9%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-002", "url": "https://www.tovikatz.com/#work=beitClouds", "qr": [37, "M4 4h7v1h-7zM12 4h2v1h-2zM17 4h1v1h-1zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h3v1h-3zM19 6h2v1h-2zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM17 7h3v1h-3zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM17 8h2v1h-2zM20 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM20 11h4v1h-4zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM18 12h1v1h-1zM21 12h1v1h-1zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM6 13h1v1h-1zM8 13h2v1h-2zM11 13h1v1h-1zM13 13h1v1h-1zM18 13h1v1h-1zM20 13h4v1h-4zM26 13h3v1h-3zM32 13h1v1h-1zM4 14h2v1h-2zM7 14h5v1h-5zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM6 15h1v1h-1zM8 15h2v1h-2zM11 15h1v1h-1zM15 15h4v1h-4zM20 15h1v1h-1zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h3v1h-3zM9 16h2v1h-2zM12 16h2v1h-2zM15 16h1v1h-1zM17 16h2v1h-2zM21 16h4v1h-4zM29 16h2v1h-2zM4 17h1v1h-1zM8 17h2v1h-2zM11 17h5v1h-5zM18 17h4v1h-4zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM4 18h3v1h-3zM8 18h4v1h-4zM13 18h1v1h-1zM16 18h3v1h-3zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM5 19h4v1h-4zM11 19h1v1h-1zM14 19h1v1h-1zM16 19h1v1h-1zM19 19h2v1h-2zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h4v1h-4zM12 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM11 21h3v1h-3zM16 21h4v1h-4zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM10 22h1v1h-1zM12 22h6v1h-6zM19 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM13 23h2v1h-2zM16 23h1v1h-1zM19 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM7 24h2v1h-2zM10 24h1v1h-1zM15 24h3v1h-3zM20 24h11v1h-11zM12 25h1v1h-1zM14 25h1v1h-1zM16 25h2v1h-2zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h5v1h-5zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h3v1h-3zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM15 29h2v1h-2zM18 29h2v1h-2zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h4v1h-4zM17 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h4v1h-4zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "beitColorful", "base": "images/v2/beit-mikdash-colorful-clouds", "title": "בית מקדש חלומי", "latin": "The Dreamed Beit HaMikdash", "alt": "בית מקדש חלומי, ציור מקורי של בית המקדש מתחת לשמי עננים צבעוניים", "year": "2026", "tech": "אקרילי על קנבס", "dims": "80 × 100 ס״מ", "dimsFull": "80 × 100 ס״מ (31.5 × 39.4 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "13,500 ₪", "desc": "מתחת לשמים סוערים בורוד, סגול וכתום ניצב בית המקדש קטן ובהיר. אור זהוב פורץ מבין העננים — סערה של צבע, ובתוכה נקודת שלווה אחת.", "storyTitle": "המקדש החלומי", "story": ["ציור המסמל את העתיד לבוא ואת הכמיהה לביאת המשיח. יצירה שמפיצה בבית נוכחות מהפנטת והופכת חלום רחוק לחזון מוחשי.", "מתחת לשמים סוערים בורוד, סגול וכתום ניצב בית המקדש קטן ובהיר. אור זהוב פורץ מבין העננים — סערה של צבע, ובתוכה נקודת שלווה אחת."], "w": 80, "h": 100, "iw": 1601, "ih": 2000, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%91%D7%99%D7%AA%20%D7%9E%D7%A7%D7%93%D7%A9%20%D7%97%D7%9C%D7%95%D7%9E%D7%99%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-003", "url": "https://www.tovikatz.com/#work=beitColorful", "qr": [37, "M4 4h7v1h-7zM14 4h1v1h-1zM17 4h3v1h-3zM21 4h3v1h-3zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h3v1h-3zM17 5h3v1h-3zM22 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM18 6h4v1h-4zM23 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h1v1h-1zM16 7h1v1h-1zM18 7h2v1h-2zM22 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h3v1h-3zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h3v1h-3zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM16 9h2v1h-2zM19 9h1v1h-1zM22 9h3v1h-3zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h1v1h-1zM14 11h2v1h-2zM19 11h1v1h-1zM21 11h4v1h-4zM4 12h2v1h-2zM7 12h1v1h-1zM10 12h2v1h-2zM15 12h4v1h-4zM22 12h2v1h-2zM26 12h3v1h-3zM30 12h2v1h-2zM4 13h3v1h-3zM11 13h3v1h-3zM15 13h2v1h-2zM20 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM5 14h2v1h-2zM10 14h1v1h-1zM15 14h2v1h-2zM20 14h2v1h-2zM23 14h3v1h-3zM29 14h3v1h-3zM4 15h3v1h-3zM8 15h1v1h-1zM11 15h1v1h-1zM13 15h5v1h-5zM19 15h1v1h-1zM22 15h1v1h-1zM24 15h2v1h-2zM27 15h2v1h-2zM30 15h2v1h-2zM4 16h2v1h-2zM8 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h2v1h-2zM17 16h1v1h-1zM19 16h5v1h-5zM25 16h2v1h-2zM29 16h1v1h-1zM31 16h2v1h-2zM6 17h4v1h-4zM11 17h2v1h-2zM15 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM23 17h3v1h-3zM27 17h1v1h-1zM4 18h1v1h-1zM7 18h4v1h-4zM13 18h3v1h-3zM17 18h1v1h-1zM22 18h1v1h-1zM25 18h1v1h-1zM29 18h4v1h-4zM5 19h1v1h-1zM8 19h2v1h-2zM13 19h1v1h-1zM15 19h1v1h-1zM17 19h1v1h-1zM19 19h6v1h-6zM26 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM10 20h1v1h-1zM13 20h2v1h-2zM16 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM25 20h1v1h-1zM27 20h1v1h-1zM31 20h1v1h-1zM7 21h3v1h-3zM11 21h4v1h-4zM16 21h3v1h-3zM20 21h1v1h-1zM22 21h1v1h-1zM26 21h2v1h-2zM29 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM7 22h1v1h-1zM9 22h4v1h-4zM15 22h3v1h-3zM20 22h2v1h-2zM25 22h3v1h-3zM31 22h2v1h-2zM8 23h2v1h-2zM12 23h3v1h-3zM16 23h1v1h-1zM20 23h3v1h-3zM25 23h1v1h-1zM31 23h2v1h-2zM4 24h1v1h-1zM6 24h1v1h-1zM9 24h4v1h-4zM14 24h1v1h-1zM17 24h2v1h-2zM20 24h1v1h-1zM24 24h5v1h-5zM30 24h1v1h-1zM12 25h2v1h-2zM15 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM23 25h2v1h-2zM28 25h1v1h-1zM30 25h3v1h-3zM4 26h7v1h-7zM12 26h1v1h-1zM17 26h1v1h-1zM20 26h2v1h-2zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM14 27h1v1h-1zM17 27h1v1h-1zM19 27h2v1h-2zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h3v1h-3zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM14 28h1v1h-1zM16 28h2v1h-2zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h5v1h-5zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h1v1h-1zM15 29h3v1h-3zM20 29h5v1h-5zM26 29h1v1h-1zM28 29h4v1h-4zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM13 30h2v1h-2zM16 30h1v1h-1zM18 30h1v1h-1zM22 30h1v1h-1zM24 30h1v1h-1zM28 30h3v1h-3zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h3v1h-3zM16 31h2v1h-2zM21 31h1v1h-1zM23 31h4v1h-4zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h2v1h-2zM15 32h5v1h-5zM21 32h1v1h-1zM24 32h2v1h-2zM27 32h2v1h-2zM31 32h1v1h-1z"], "video": "video/beit-mikdash-chalomi.mp4"}, {"key": "hakotel", "base": "images/v2/hakotel-triptych", "title": "הכותל (שלושה חלקים)", "latin": "The Kotel", "alt": "הכותל, ציור מקורי בשלושה חלקים של אבני הכותל", "year": "2026", "tech": "אקרילי על קנבס", "dims": "שלושה חלקים של 60 × 60 ס״מ כל אחד, סך הכול 180 × 60 ס״מ", "dimsFull": "שלושה חלקים של 60 × 60 ס״מ (23.6 × 23.6 אינץ׳) כל אחד, סך הכול 180 × 60 ס״מ (70.9 × 23.6 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "16,000 ₪", "desc": "שלושה חלקים, קיר אחד: אבני הכותל בגווני חול, ורוד, ירוק מנטה ושמנת, שכבה על שכבה של דורות. למטה, שורת דמויות קטנות — תפילות שנאספות אל האבן.", "storyTitle": "הכותל", "story": ["שלושה חלקים, קיר אחד: אבני הכותל בגווני חול, ורוד, ירוק מנטה ושמנת, שכבה על שכבה של דורות. למטה, שורת דמויות קטנות — תפילות שנאספות אל האבן."], "w": 180, "h": 60, "iw": 2000, "ih": 638, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%94%D7%9B%D7%95%D7%AA%D7%9C%20%28%D7%A9%D7%9C%D7%95%D7%A9%D7%94%20%D7%97%D7%9C%D7%A7%D7%99%D7%9D%29%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-004", "url": "https://www.tovikatz.com/#work=hakotel", "qr": [37, "M4 4h7v1h-7zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h2v1h-2zM21 4h3v1h-3zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM14 5h6v1h-6zM22 5h3v1h-3zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM16 6h1v1h-1zM23 6h2v1h-2zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM13 7h3v1h-3zM18 7h3v1h-3zM22 7h2v1h-2zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM14 8h1v1h-1zM17 8h3v1h-3zM21 8h3v1h-3zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM17 9h7v1h-7zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h3v1h-3zM16 11h2v1h-2zM20 11h3v1h-3zM24 11h1v1h-1zM4 12h3v1h-3zM8 12h5v1h-5zM14 12h2v1h-2zM18 12h9v1h-9zM30 12h1v1h-1zM5 13h4v1h-4zM14 13h2v1h-2zM20 13h1v1h-1zM26 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM4 14h1v1h-1zM10 14h4v1h-4zM17 14h1v1h-1zM21 14h1v1h-1zM24 14h3v1h-3zM30 14h3v1h-3zM5 15h1v1h-1zM8 15h2v1h-2zM15 15h1v1h-1zM21 15h2v1h-2zM25 15h1v1h-1zM28 15h1v1h-1zM31 15h1v1h-1zM5 16h4v1h-4zM10 16h3v1h-3zM16 16h1v1h-1zM19 16h5v1h-5zM25 16h2v1h-2zM29 16h1v1h-1zM31 16h2v1h-2zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h3v1h-3zM20 17h2v1h-2zM24 17h4v1h-4zM29 17h1v1h-1zM32 17h1v1h-1zM4 18h3v1h-3zM9 18h8v1h-8zM18 18h1v1h-1zM21 18h2v1h-2zM24 18h2v1h-2zM27 18h1v1h-1zM29 18h1v1h-1zM31 18h2v1h-2zM4 19h2v1h-2zM8 19h1v1h-1zM16 19h4v1h-4zM21 19h4v1h-4zM26 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM10 20h2v1h-2zM13 20h1v1h-1zM15 20h1v1h-1zM18 20h1v1h-1zM20 20h2v1h-2zM25 20h3v1h-3zM29 20h1v1h-1zM31 20h2v1h-2zM7 21h1v1h-1zM9 21h1v1h-1zM11 21h2v1h-2zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h3v1h-3zM24 21h1v1h-1zM26 21h1v1h-1zM29 21h2v1h-2zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h4v1h-4zM14 22h1v1h-1zM17 22h1v1h-1zM20 22h2v1h-2zM25 22h3v1h-3zM31 22h2v1h-2zM5 23h1v1h-1zM8 23h2v1h-2zM13 23h1v1h-1zM15 23h1v1h-1zM19 23h1v1h-1zM21 23h3v1h-3zM25 23h2v1h-2zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM7 24h2v1h-2zM10 24h2v1h-2zM14 24h1v1h-1zM16 24h1v1h-1zM19 24h3v1h-3zM24 24h5v1h-5zM12 25h6v1h-6zM20 25h1v1h-1zM23 25h2v1h-2zM28 25h1v1h-1zM30 25h3v1h-3zM4 26h7v1h-7zM12 26h1v1h-1zM14 26h3v1h-3zM18 26h1v1h-1zM21 26h1v1h-1zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h2v1h-2zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM16 27h7v1h-7zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM12 28h4v1h-4zM18 28h2v1h-2zM21 28h1v1h-1zM24 28h5v1h-5zM31 28h2v1h-2zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM13 29h3v1h-3zM18 29h1v1h-1zM21 29h2v1h-2zM24 29h1v1h-1zM28 29h1v1h-1zM30 29h3v1h-3zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h2v1h-2zM17 30h1v1h-1zM21 30h2v1h-2zM27 30h3v1h-3zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h4v1h-4zM21 31h1v1h-1zM23 31h4v1h-4zM28 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h2v1h-2zM16 32h1v1h-1zM19 32h3v1h-3zM23 32h7v1h-7zM31 32h2v1h-2z"], "video": ""}, {"key": "hitbodedut", "base": "images/v2/hitbodedut-forest", "title": "התבודדות ביער", "latin": "Hitbodedut in the Forest", "alt": "התבודדות ביער, ציור מקורי של דמות בטלית בשביל יער צבעוני", "year": "2026", "tech": "אקרילי על קנבס", "dims": "60 × 80 ס״מ", "dimsFull": "60 × 80 ס״מ (23.6 × 31.5 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "9,500 ₪", "desc": "דמות עטופה בטלית הולכת לבדה בשביל יער. עצים גבוהים, עלים באדום, ורוד וירוק, ואור שמסתנן בין הגזעים — שיחה שקטה בין אדם לבוראו.", "storyTitle": "התבודדות", "story": ["ביער, כשאין איש מסביב, מתחילה השיחה האמיתית. התבודדות בהשראת הבעל שם טוב – תזכורת לכך שחיבור עמוק לקב״ה הופך כל לבד לאחדות."], "w": 60, "h": 80, "iw": 1505, "ih": 2000, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%94%D7%AA%D7%91%D7%95%D7%93%D7%93%D7%95%D7%AA%20%D7%91%D7%99%D7%A2%D7%A8%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-005", "url": "https://www.tovikatz.com/#work=hitbodedut", "qr": [37, "M4 4h7v1h-7zM12 4h2v1h-2zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h3v1h-3zM19 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM17 7h2v1h-2zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM18 8h3v1h-3zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h3v1h-3zM20 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM19 11h1v1h-1zM21 11h3v1h-3zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM18 12h1v1h-1zM20 12h2v1h-2zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM5 13h1v1h-1zM8 13h1v1h-1zM13 13h1v1h-1zM20 13h4v1h-4zM26 13h3v1h-3zM32 13h1v1h-1zM4 14h3v1h-3zM9 14h4v1h-4zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM4 15h3v1h-3zM11 15h2v1h-2zM15 15h3v1h-3zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h1v1h-1zM6 16h3v1h-3zM10 16h1v1h-1zM12 16h2v1h-2zM15 16h1v1h-1zM17 16h8v1h-8zM29 16h2v1h-2zM4 17h2v1h-2zM7 17h2v1h-2zM11 17h5v1h-5zM19 17h3v1h-3zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM6 18h2v1h-2zM10 18h1v1h-1zM12 18h2v1h-2zM16 18h3v1h-3zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM4 19h1v1h-1zM8 19h1v1h-1zM11 19h2v1h-2zM16 19h1v1h-1zM18 19h2v1h-2zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM4 20h1v1h-1zM10 20h3v1h-3zM15 20h1v1h-1zM17 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM6 21h3v1h-3zM11 21h4v1h-4zM16 21h4v1h-4zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM9 22h3v1h-3zM13 22h4v1h-4zM18 22h2v1h-2zM21 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM8 24h1v1h-1zM10 24h3v1h-3zM15 24h3v1h-3zM19 24h12v1h-12zM12 25h2v1h-2zM16 25h2v1h-2zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM14 26h4v1h-4zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h2v1h-2zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h3v1h-3zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM15 29h2v1h-2zM18 29h2v1h-2zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h4v1h-4zM17 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h4v1h-4zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h2v1h-2zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "shofar", "base": "images/v2/tekiat-shofar", "title": "תקיעת שופר", "latin": "Sounding of the Shofar", "alt": "תקיעת שופר, ציור מקורי של דמות בטלית תוקעת בשופר וסביבה גלי צבע", "year": "2026", "tech": "אקרילי על קנבס", "dims": "60 × 80 ס״מ", "dimsFull": "60 × 80 ס״מ (23.6 × 31.5 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "9,500 ₪", "desc": "דמות בטלית תוקעת בשופר, וקולו מתפרץ החוצה בגלים צבעוניים על רקע כהה. צליל אחד שממלא את כל הקנבס — ומעיר את הלב.", "storyTitle": "סימפוניה של נשמות", "story": ["השופר הוא קריאה לעורר את הנשמה, לשוב ולהתחבר אל המהות העמוקה ביותר שלנו.", "בציור הזה פורץ מתוך השופר אור צבעוני, כשכל צבע מייצג נשמה יהודית המוצאת את דרכה חזרה בתשובה. כל נשמה נושאת עמה מסע ייחודי משלה, אתגרים משלה ותיקון משלה — הייעוד והריפוי שהיא נועדה להביא לעולם.", "הצבעים שונים זה מזה, כי אין שתי נשמות זהות. לכל אחת יש דרך משלה, אור משלה ותרומה ייחודית משלה. ועם זאת, כשכל האורות האלה מתחברים יחד, הם יוצרים הרמוניה עוצרת נשימה — סימפוניה יפהפייה של נשמות.", "כי תשובה אינה עניין של להפוך לדומים זה לזה. היא על כך שכל נשמה מוצאת את דרכה הייחודית חזרה אל האור שלה, ויחד נוצר משהו יפה לאין שיעור."], "w": 60, "h": 80, "iw": 1484, "ih": 2000, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%AA%D7%A7%D7%99%D7%A2%D7%AA%20%D7%A9%D7%95%D7%A4%D7%A8%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-009", "url": "https://www.tovikatz.com/#work=shofar", "qr": [37, "M4 4h7v1h-7zM12 4h2v1h-2zM18 4h1v1h-1zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM17 5h2v1h-2zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h3v1h-3zM20 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM17 8h4v1h-4zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM20 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h7v1h-7zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM17 12h2v1h-2zM20 12h2v1h-2zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM4 13h2v1h-2zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM20 13h4v1h-4zM26 13h3v1h-3zM32 13h1v1h-1zM4 14h1v1h-1zM10 14h1v1h-1zM12 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM4 15h1v1h-1zM8 15h2v1h-2zM12 15h1v1h-1zM15 15h5v1h-5zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h1v1h-1zM7 16h1v1h-1zM9 16h3v1h-3zM13 16h1v1h-1zM15 16h1v1h-1zM21 16h4v1h-4zM29 16h2v1h-2zM7 17h1v1h-1zM12 17h1v1h-1zM14 17h2v1h-2zM17 17h1v1h-1zM19 17h3v1h-3zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM4 18h3v1h-3zM8 18h1v1h-1zM10 18h3v1h-3zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h2v1h-2zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM5 19h3v1h-3zM9 19h1v1h-1zM12 19h3v1h-3zM16 19h2v1h-2zM19 19h1v1h-1zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM4 20h1v1h-1zM6 20h7v1h-7zM15 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM9 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM16 21h2v1h-2zM19 21h1v1h-1zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h2v1h-2zM13 22h1v1h-1zM15 22h2v1h-2zM19 22h3v1h-3zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM6 23h2v1h-2zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM7 24h5v1h-5zM13 24h5v1h-5zM21 24h10v1h-10zM12 25h1v1h-1zM16 25h3v1h-3zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h5v1h-5zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h5v1h-5zM18 29h2v1h-2zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h2v1h-2zM17 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h4v1h-4zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "thought", "base": "images/v2/thought-creates-reality", "title": "חשיבה יוצרת מציאות", "latin": "Thought Creates Reality", "alt": "חשיבה יוצרת מציאות, ציור מקורי של עץ שחציו חשוף וחציו פורח בצבעים", "year": "2026", "tech": "אקרילי על קנבס", "dims": "60 × 60 ס״מ", "dimsFull": "60 × 60 ס״מ (23.6 × 23.6 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "8,000 ₪", "desc": "עץ אחד, שני עולמות: חציו חשוף וכהה, חציו פורח באלפי נקודות צבע מעל שדה פרחים. כך נראית מחשבה כשהיא בוחרת לפרוח.", "storyTitle": "חשיבה יוצרת מציאות", "story": ["המחשבות שלנו אינן חולפות באוויר – הן מציירות את הקווים הראשונים של המציאות. היצירה הזו מזמינה לעצור, להאיר את התודעה ולבחור במחשבה חיובית שמתרגמת את עצמה לצמיחה, אור והמשכיות.", "עץ אחד, שני עולמות: חציו חשוף וכהה, חציו פורח באלפי נקודות צבע מעל שדה פרחים. כך נראית מחשבה כשהיא בוחרת לפרוח."], "w": 60, "h": 60, "iw": 2000, "ih": 1923, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%97%D7%A9%D7%99%D7%91%D7%94%20%D7%99%D7%95%D7%A6%D7%A8%D7%AA%20%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-006", "url": "https://www.tovikatz.com/#work=thought", "qr": [37, "M4 4h7v1h-7zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h2v1h-2zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h4v1h-4zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM17 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM16 7h4v1h-4zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h2v1h-2zM19 8h2v1h-2zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h2v1h-2zM17 9h2v1h-2zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM14 11h1v1h-1zM16 11h1v1h-1zM18 11h1v1h-1zM20 11h4v1h-4zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h4v1h-4zM21 12h1v1h-1zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM6 13h4v1h-4zM11 13h1v1h-1zM14 13h1v1h-1zM16 13h2v1h-2zM20 13h4v1h-4zM26 13h3v1h-3zM32 13h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h2v1h-2zM13 14h5v1h-5zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM6 15h1v1h-1zM11 15h4v1h-4zM19 15h1v1h-1zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h4v1h-4zM10 16h1v1h-1zM13 16h2v1h-2zM16 16h1v1h-1zM18 16h1v1h-1zM21 16h4v1h-4zM29 16h2v1h-2zM15 17h2v1h-2zM18 17h4v1h-4zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM5 18h4v1h-4zM10 18h1v1h-1zM12 18h1v1h-1zM14 18h2v1h-2zM17 18h1v1h-1zM20 18h2v1h-2zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM11 19h1v1h-1zM14 19h2v1h-2zM18 19h2v1h-2zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM7 20h4v1h-4zM12 20h2v1h-2zM16 20h1v1h-1zM18 20h2v1h-2zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM5 21h2v1h-2zM9 21h1v1h-1zM18 21h2v1h-2zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM6 22h2v1h-2zM9 22h2v1h-2zM12 22h2v1h-2zM17 22h3v1h-3zM21 22h1v1h-1zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM6 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM15 23h1v1h-1zM17 23h2v1h-2zM20 23h3v1h-3zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h3v1h-3zM9 24h4v1h-4zM17 24h2v1h-2zM21 24h10v1h-10zM12 25h2v1h-2zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM15 27h4v1h-4zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM15 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h2v1h-2zM16 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM16 31h2v1h-2zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h2v1h-2zM15 32h1v1h-1zM19 32h1v1h-1zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "seaPink", "base": "images/v2/sea-pink-sunset", "title": "ים ושקיעה וורודה", "latin": "Sea and Pink Sunset", "alt": "ים ושקיעה וורודה, ציור מקורי של ים כהה מתחת לשמי עננים ואופק ורוד", "year": "2026", "tech": "אקרילי על קנבס", "dims": "60 × 60 ס״מ", "dimsFull": "60 × 60 ס״מ (23.6 × 23.6 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "8,000 ₪", "desc": "ים כהה וגלי מתחת לשמי עננים אפורים־כחולים, ופס ורוד דק על קו האופק. רגע אחרון של אור, לפני שהיום נפרד בשקט.", "storyTitle": "", "story": [], "w": 60, "h": 60, "iw": 2000, "ih": 1989, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%99%D7%9D%20%D7%95%D7%A9%D7%A7%D7%99%D7%A2%D7%94%20%D7%95%D7%95%D7%A8%D7%95%D7%93%D7%94%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-008", "url": "https://www.tovikatz.com/#work=seaPink", "qr": [37, "M4 4h7v1h-7zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h2v1h-2zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h5v1h-5zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h3v1h-3zM17 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM16 7h3v1h-3zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h6v1h-6zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h2v1h-2zM20 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h3v1h-3zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM14 12h4v1h-4zM21 12h1v1h-1zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM6 13h3v1h-3zM11 13h1v1h-1zM14 13h1v1h-1zM16 13h2v1h-2zM19 13h5v1h-5zM26 13h3v1h-3zM32 13h1v1h-1zM5 14h1v1h-1zM8 14h4v1h-4zM13 14h5v1h-5zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM5 15h2v1h-2zM8 15h1v1h-1zM11 15h4v1h-4zM20 15h1v1h-1zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM10 16h1v1h-1zM12 16h3v1h-3zM16 16h1v1h-1zM18 16h2v1h-2zM21 16h4v1h-4zM29 16h2v1h-2zM4 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM15 17h2v1h-2zM18 17h4v1h-4zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM5 18h1v1h-1zM7 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM14 18h2v1h-2zM17 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM4 19h1v1h-1zM8 19h2v1h-2zM14 19h2v1h-2zM18 19h3v1h-3zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM4 20h2v1h-2zM10 20h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM5 21h2v1h-2zM9 21h1v1h-1zM11 21h2v1h-2zM18 21h2v1h-2zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM6 22h1v1h-1zM8 22h3v1h-3zM12 22h1v1h-1zM17 22h5v1h-5zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM7 23h1v1h-1zM11 23h1v1h-1zM13 23h3v1h-3zM17 23h3v1h-3zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM9 24h4v1h-4zM14 24h1v1h-1zM17 24h2v1h-2zM21 24h10v1h-10zM12 25h1v1h-1zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM18 26h1v1h-1zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM14 27h5v1h-5zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM19 29h1v1h-1zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM16 31h2v1h-2zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h4v1h-4zM19 32h1v1h-1zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "seaSky", "base": "images/v2/sea-and-sky", "title": "ים ושמים", "latin": "Sea and Sky", "alt": "ים ושמים, ציור מקורי של ים כחול מתחת לשמי עננים ושמש", "year": "2026", "tech": "אקרילי על קנבס", "dims": "100 × 70 ס״מ", "dimsFull": "100 × 70 ס״מ (39.4 × 27.6 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "12,000 ₪", "desc": "שמש בוקעת מבין עננים לבנים ומפזרת קרניים על ים כחול עמוק. הגלים מנצנצים, והאופק כולו הבטחה של בוקר חדש.", "storyTitle": "לזרום עם הזרם", "story": ["יש סיבה רוחנית לכך שאנחנו אוהבים ללכת לים. יש בו רוגע, שקט, נוכחות ועוצמה – וזה לא במקרה. המים מסמלים את מידת החסד: כמו שהשפע האלוקי יורד מלמעלה ללא תנאי, כך המים יורדים וזורמים. אין רע שיורד מלמעלה, ולעיתים אנו מפרשים את המציאות כקושי – והים מזכיר שחסד אינו תמיד שקט; לפעמים הוא עמוק וסוער, אך שורשו תמיד טוב. המים בתנועה מתמדת, לא נאחזים בצורה אחת, וכך גם האמונה: פחות להיתקע ב״למה זה קרה לי״ ויותר לבטוח ולהתמסר. הים שציירתי הוא תזכורת לכך שהחסד מקיף אותנו תמיד, וכל שנותר הוא להסכים לזרום.", "שמש בוקעת מבין עננים לבנים ומפזרת קרניים על ים כחול עמוק. הגלים מנצנצים, והאופק כולו הבטחה של בוקר חדש."], "w": 100, "h": 70, "iw": 2000, "ih": 1390, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%99%D7%9D%20%D7%95%D7%A9%D7%9E%D7%99%D7%9D%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-007", "url": "https://www.tovikatz.com/#work=seaSky", "qr": [37, "M4 4h7v1h-7zM12 4h2v1h-2zM17 4h2v1h-2zM20 4h5v1h-5zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h6v1h-6zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM21 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM17 8h4v1h-4zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h3v1h-3zM21 11h3v1h-3zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM17 12h2v1h-2zM21 12h1v1h-1zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM11 13h3v1h-3zM19 13h5v1h-5zM26 13h3v1h-3zM32 13h1v1h-1zM4 14h8v1h-8zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM5 15h2v1h-2zM8 15h2v1h-2zM11 15h2v1h-2zM15 15h4v1h-4zM20 15h1v1h-1zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM10 16h1v1h-1zM12 16h2v1h-2zM15 16h1v1h-1zM19 16h1v1h-1zM21 16h4v1h-4zM29 16h2v1h-2zM4 17h3v1h-3zM8 17h1v1h-1zM12 17h1v1h-1zM14 17h2v1h-2zM17 17h1v1h-1zM19 17h3v1h-3zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM4 18h2v1h-2zM7 18h2v1h-2zM10 18h1v1h-1zM13 18h1v1h-1zM16 18h1v1h-1zM18 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM4 19h2v1h-2zM9 19h1v1h-1zM12 19h1v1h-1zM16 19h2v1h-2zM19 19h2v1h-2zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h2v1h-2zM10 20h1v1h-1zM15 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM5 21h2v1h-2zM8 21h1v1h-1zM13 21h1v1h-1zM16 21h2v1h-2zM19 21h1v1h-1zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM6 22h1v1h-1zM10 22h1v1h-1zM12 22h1v1h-1zM14 22h3v1h-3zM19 22h3v1h-3zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM7 23h1v1h-1zM11 23h2v1h-2zM14 23h1v1h-1zM16 23h1v1h-1zM19 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM7 24h4v1h-4zM12 24h1v1h-1zM14 24h4v1h-4zM21 24h10v1h-10zM12 25h1v1h-1zM16 25h3v1h-3zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h1v1h-1zM15 26h3v1h-3zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h2v1h-2zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h2v1h-2zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM15 29h2v1h-2zM18 29h2v1h-2zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h2v1h-2zM15 30h1v1h-1zM17 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM15 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}, {"key": "kriat2", "base": "images/v2/kriyat-yam-suf-2", "title": "קריעת ים סוף 2", "latin": "Kriyat Yam Suf II", "alt": "קריעת ים סוף 2, ציור מקורי של הים הנבקע לשני קירות כחולים ושביל זהב בתווך", "year": "2026", "tech": "אקרילי על קנבס", "dims": "120 × 80 ס״מ", "dimsFull": "120 × 80 ס״מ (47.2 × 31.5 אינץ׳)", "edition": "יצירה יחידה (1/1)", "price": "15,000 ₪", "desc": "שני קירות ים כחולים נפתחים אל שביל זהוב, ובקצהו זריחה. אין כאן המון — רק דרך אחת פתוחה, ומי שמוכן ללכת בה.", "storyTitle": "", "story": [], "w": 120, "h": 80, "iw": 2000, "ih": 1316, "wa": "https://wa.me/972549032439?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%94%D7%99%D7%A6%D7%99%D7%A8%D7%94%20%D7%B4%D7%A7%D7%A8%D7%99%D7%A2%D7%AA%20%D7%99%D7%9D%20%D7%A1%D7%95%D7%A3%202%D7%B4%20%D7%A9%D7%9C%20%D7%98%D7%95%D7%91%D7%99%20%D7%9B%D7%A5.", "status": "available", "reg": "TK-2026-010", "url": "https://www.tovikatz.com/#work=kriat2", "qr": [37, "M4 4h7v1h-7zM12 4h2v1h-2zM18 4h1v1h-1zM21 4h4v1h-4zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM17 5h2v1h-2zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h1v1h-1zM15 6h3v1h-3zM22 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h2v1h-2zM15 7h1v1h-1zM19 7h3v1h-3zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h4v1h-4zM17 8h4v1h-4zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM18 9h1v1h-1zM22 9h2v1h-2zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM13 11h1v1h-1zM15 11h1v1h-1zM17 11h2v1h-2zM21 11h3v1h-3zM4 12h4v1h-4zM10 12h1v1h-1zM12 12h1v1h-1zM17 12h2v1h-2zM20 12h2v1h-2zM25 12h1v1h-1zM28 12h3v1h-3zM32 12h1v1h-1zM4 13h1v1h-1zM7 13h3v1h-3zM11 13h3v1h-3zM20 13h4v1h-4zM26 13h3v1h-3zM32 13h1v1h-1zM6 14h1v1h-1zM10 14h2v1h-2zM18 14h1v1h-1zM20 14h1v1h-1zM22 14h1v1h-1zM24 14h2v1h-2zM27 14h2v1h-2zM30 14h2v1h-2zM7 15h3v1h-3zM12 15h1v1h-1zM15 15h4v1h-4zM20 15h1v1h-1zM22 15h1v1h-1zM26 15h3v1h-3zM32 15h1v1h-1zM4 16h1v1h-1zM6 16h1v1h-1zM8 16h4v1h-4zM13 16h1v1h-1zM15 16h1v1h-1zM21 16h4v1h-4zM29 16h2v1h-2zM6 17h3v1h-3zM11 17h1v1h-1zM13 17h3v1h-3zM17 17h1v1h-1zM19 17h3v1h-3zM23 17h1v1h-1zM26 17h2v1h-2zM30 17h3v1h-3zM6 18h2v1h-2zM9 18h2v1h-2zM13 18h2v1h-2zM16 18h1v1h-1zM18 18h1v1h-1zM20 18h2v1h-2zM23 18h1v1h-1zM25 18h1v1h-1zM27 18h2v1h-2zM30 18h3v1h-3zM5 19h3v1h-3zM11 19h2v1h-2zM16 19h2v1h-2zM24 19h1v1h-1zM26 19h3v1h-3zM31 19h1v1h-1zM4 20h2v1h-2zM7 20h6v1h-6zM14 20h2v1h-2zM20 20h1v1h-1zM22 20h1v1h-1zM25 20h1v1h-1zM28 20h2v1h-2zM31 20h1v1h-1zM7 21h3v1h-3zM14 21h1v1h-1zM16 21h2v1h-2zM19 21h1v1h-1zM22 21h1v1h-1zM24 21h2v1h-2zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM6 22h1v1h-1zM9 22h2v1h-2zM12 22h1v1h-1zM15 22h2v1h-2zM19 22h3v1h-3zM24 22h1v1h-1zM27 22h1v1h-1zM30 22h1v1h-1zM7 23h2v1h-2zM13 23h2v1h-2zM16 23h1v1h-1zM19 23h1v1h-1zM21 23h2v1h-2zM24 23h1v1h-1zM26 23h1v1h-1zM30 23h1v1h-1zM5 24h1v1h-1zM7 24h2v1h-2zM10 24h2v1h-2zM13 24h1v1h-1zM15 24h3v1h-3zM19 24h12v1h-12zM12 25h3v1h-3zM16 25h3v1h-3zM20 25h3v1h-3zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM13 26h5v1h-5zM20 26h1v1h-1zM22 26h3v1h-3zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h2v1h-2zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM31 27h2v1h-2zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h2v1h-2zM16 28h1v1h-1zM18 28h1v1h-1zM20 28h2v1h-2zM24 28h5v1h-5zM30 28h1v1h-1zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h2v1h-2zM15 29h2v1h-2zM18 29h2v1h-2zM21 29h3v1h-3zM25 29h1v1h-1zM28 29h2v1h-2zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h2v1h-2zM17 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM15 31h1v1h-1zM18 31h1v1h-1zM22 31h1v1h-1zM24 31h4v1h-4zM29 31h1v1h-1zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h3v1h-3zM16 32h1v1h-1zM18 32h2v1h-2zM22 32h4v1h-4zM29 32h1v1h-1zM31 32h1v1h-1z"], "video": ""}];
+var WA = "972549032439", MAIL = "elisha770@gmail.com";
+var ROOMS = {
+  living: { src: "images/rooms/living.webp", w: 1600, h: 1200, cx: 52, cy: 35, k: 0.30, alt: "סלון לדוגמה, והיצירה תלויה על הקיר" },
+  dining: { src: "images/rooms/dining.webp", w: 1600, h: 1200, cx: 44, cy: 33, k: 0.30, alt: "פינת אוכל לדוגמה, והיצירה תלויה על הקיר" },
+  stairs: { src: "images/rooms/stairs.webp", w: 1200, h: 1600, cx: 31, cy: 39, k: 0.42, alt: "גרם מדרגות לדוגמה, והיצירה תלויה על הקיר" }
+};
+var $ = function (id) { return document.getElementById(id); };
+var root = document.documentElement, RTL = root.dir === "rtl";
+/* motion is off when the system asks for less of it, or when "stop animations" is chosen in the accessibility menu */
+var reduceMQ = window.matchMedia("(prefers-reduced-motion: reduce)");
+function moving() { return !reduceMQ.matches && !root.classList.contains("a11y-still"); }
+
+/* links that open WhatsApp or another site say so to screen readers */
+document.querySelectorAll('a[target="_blank"]').forEach(function (a) {
+  var s = document.createElement("span"); s.className = "sr"; s.textContent = " (נפתח בחלון חדש)"; a.appendChild(s);
+});
+function wa(text) { return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
+function srcset(w) { return [480, 800, 1200, 1600].map(function (s) { return w.base + "-" + s + ".webp " + s + "w"; }).join(", "); }
+$("yr").textContent = new Date().getFullYear();
+var visit = wa("שלום טובי, הגעתי מהאתר ואשמח לתאם צפייה פרטית בסטודיו.");
+["wa-info", "wa-contact", "wa-visit", "wa-foot"].forEach(function (id) { $(id).href = visit; });
+$("wa-float").href = wa("שלום טובי, הגעתי מהאתר ואשמח לקבל פרטים על יצירה.");
+
+/* the words the script writes (the real site's), kept together so the English page can translate them */
+var T = {
+  cartAria: "סל הקניות", favAria: "האוסף שלי", cartAdd: "הוספה לסל", cartAdded: "בסל ✓", cartRemove: "הסרה מהסל",
+  favAdd: "הוספה לאוסף שלי", favAdded: "באוסף שלי", favToggle: "סימון כמועדפת: ", favRemove: "הסרה מהאוסף",
+  addedCart: "נוסף לסל: ", removedCart: "הוסר מהסל: ", addedFav: "נוסף לאוסף שלי: ", removedFav: "הוסר מהאוסף שלי: ",
+  details: "פרטים: ", total: "סך הכול", sold: "באוסף פרטי",
+  buy: "שלום, אשמח לרכוש את היצירות הבאות מהאתר של טובי כץ:", favList: "שלום, אלה היצירות שסימנתי באוסף שלי באתר של טובי כץ:",
+  shareWork: "הציור של טובי כץ: ", shareSite: "גלריית הציורים המקוריים של טובי כץ",
+  tourOf: "סיור מודרך · יצירה {a} מתוך {b}", reg: "מספר רישום", unique: "יצירה מקורית יחידה, חתומה בידי האמנית",
+  inqHello: "שלום, כאן {n}.", inqWork: "אשמח לתאם צפייה פרטית ביצירה ״{t}״ של טובי כץ.",
+  inqGeneral: "אשמח לתאם צפייה פרטית ביצירות של טובי כץ.", inqContact: "אפשר לחזור אליי ב: {c}", inqNotes: "הערות: {n}",
+  fError: "נא למלא שם ופרטי קשר, כדי שנוכל לחזור אליכם.",
+  sentText: "תודה, {n}. ההודעה מוכנה עם כל הפרטים — בחרו וואטסאפ או דוא״ל, והיא תגיע ישירות לסטודיו.",
+  viewing: "צפייה פרטית", playVideo: "צפו ביצירה מקרוב", stopVideo: "חזרה לתמונה",
+  ownAlt: "תמונת הקיר שהעליתם, והיצירה תלויה עליו", filtered: "מוצגות {n} יצירות"
+};
+function fmt(s, o) { return s.replace(/\{(\w)\}/g, function (m, k) { return o[k]; }); }
+function priceNum(w) { return parseFloat(w.price.replace(/[^0-9.]/g, "")) || 0; }
+function money(n) { return RTL ? n.toLocaleString("he-IL") + " ₪" : "$" + n.toLocaleString("en-US"); }
+function byKey(k) { for (var i = 0; i < WORKS.length; i++) if (WORKS[i].key === k) return i; return -1; }
+
+/* a short message for screen readers, said from inside whatever dialog is open (the page behind it is inert) */
+function announce(text) {
+  var open = document.querySelectorAll("dialog[open]"), top = open.length ? open[open.length - 1] : null;
+  var el = (top && top.querySelector("[data-announce]")) || $("announce");
+  el.textContent = ""; setTimeout(function () { el.textContent = text; }, 40);
+}
+
+/* the cart and my collection, remembered on this device (the real site's storage, so nothing chosen there is lost) */
+function load(key) { try { return (JSON.parse(localStorage.getItem(key) || "[]") || []).filter(function (k) { return byKey(k) >= 0; }); } catch (e) { return []; } }
+function keep(key, list) { try { localStorage.setItem(key, JSON.stringify(list)); } catch (e) {} }
+var CART = load("tovi-cart"), FAVS = load("tovi-favs");
+
+/* every panel and window opens and closes with a short motion, and closes on Esc, on its close button or on the page behind */
+function dlgFrames(d) {
+  return d.classList.contains("drawer")
+    ? [{ transform: "translateX(" + (RTL ? -48 : 48) + "px)", opacity: 0 }, { transform: "none", opacity: 1 }]
+    : [{ transform: "translateY(14px)", opacity: 0 }, { transform: "none", opacity: 1 }];
+}
+/* what opened a panel gets the focus back when it closes (Safari does not focus a clicked button, so the click is noted too) */
+var lastClick = { el: null, at: 0 };
+document.addEventListener("click", function (e) { lastClick = { el: e.target.closest ? e.target.closest("button, a") : null, at: Date.now() }; }, true);
+function whoOpened() {
+  if (lastClick.el && Date.now() - lastClick.at < 1000) return lastClick.el;
+  var a = document.activeElement; return a && a !== document.body ? a : null;
+}
+function showDlg(d) {
+  if (d.open) return;
+  d._from = whoOpened();
+  d.showModal();
+  if (moving()) d.animate(dlgFrames(d), { duration: 390, easing: EASE });
+}
+function hideDlg(d) {
+  if (!d.open || d.dataset.closing) return;
+  if (!moving()) { d.close(); return; }
+  d.dataset.closing = "1";
+  var a = d.animate(dlgFrames(d).reverse(), { duration: 260, easing: "ease-in", fill: "forwards" });
+  a.finished.then(function () { d.close(); a.cancel(); delete d.dataset.closing; });
+}
+document.querySelectorAll("dialog.drawer, dialog.modal, #tour").forEach(function (d) {
+  d.addEventListener("cancel", function (e) { if (moving() && e.cancelable) { e.preventDefault(); hideDlg(d); } });
+  d.addEventListener("click", function (e) {
+    var r = d.getBoundingClientRect();
+    if (e.target === d && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) hideDlg(d);
+  });
+  d.querySelectorAll("[data-close]").forEach(function (b) { b.addEventListener("click", function () { hideDlg(d); }); });
+  d.addEventListener("close", function () {
+    var f = d._from; d._from = null;
+    if (f && f.isConnected && f.getClientRects().length) f.focus({ preventScroll: true });
+  });
+});
+
+/* the menu row folds away once the page is scrolled */
+var hdr = $("hdr");
+function fold() { hdr.classList.toggle("folded", window.scrollY > 40); }
+window.addEventListener("scroll", fold, { passive: true }); fold();
+
+/* paintings fade in once loaded */
+document.querySelectorAll(".mat img, .bio img").forEach(function (img) {
+  var done = function () { img.classList.add("ld"); };
+  if (img.complete && img.naturalWidth) done(); else { img.addEventListener("load", done); img.addEventListener("error", done); }
+});
+
+/* what lies below the fold when the page opens comes into view as you reach it; nothing already on screen moves */
+if (moving() && "IntersectionObserver" in window) {
+  var reveal = new IntersectionObserver(function (en) {
+    en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); reveal.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".intro .lead, .intro .body, #works-h, .art, .band, #artist-h, .bio figure, .bio-text, .process, .sec-head, .cards li, .contact > div")
+    .forEach(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight) { el.classList.add("rv"); reveal.observe(el); }
+    });
+}
+
+/* opening slides: arrows, swipe, and a progress line */
+(function () {
+  var slides = [].slice.call(document.querySelectorAll(".slide")), n = slides.length, at = 0;
+  var track = $("track"), status = $("slide-status");
+  /* the opening video plays only while its slide is showing and on screen; it starts paused for reduced motion */
+  var vid = $("hero-video"), vbtn = $("vid-toggle"), heroSeen = true;
+  var stopped = !moving();
+  function syncVideo() {
+    if (!vid) return;
+    if (at === 0 && heroSeen && !stopped) { var p = vid.play(); if (p) p.catch(function () { stopped = true; label(); }); }
+    else vid.pause();
+    label();
+  }
+  function label() {
+    vbtn.setAttribute("aria-label", stopped ? "הפעלת הווידאו" : "השהיית הווידאו");
+    vbtn.querySelector("use").setAttribute("href", stopped ? "#i-play" : "#i-pause");
+  }
+  if (vid) {
+    vbtn.addEventListener("click", function () {
+      stopped = !stopped; syncVideo();
+      if (moving()) vbtn.animate([{ transform: "scale(.7)", opacity: .4 }, { transform: "none", opacity: .9 }], { duration: 340, easing: "cubic-bezier(.2, .75, .2, 1)" });
+    });
+    new IntersectionObserver(function (en) { heroSeen = en[0].isIntersecting; syncVideo(); }).observe($("hero"));
+    document.addEventListener("a11y-still", function () { stopped = true; syncVideo(); });
+  }
+  track.style.setProperty("--n", n);
+  function go(i, announce) {
+    at = (i + n) % n;
+    slides.forEach(function (s, k) { var on = k === at; s.classList.toggle("on", on); s.inert = !on; });
+    track.style.setProperty("--i", at);
+    if (announce) status.textContent = "שקופית " + (at + 1) + " מתוך " + n;
+    syncVideo();
+  }
+  $("prev").addEventListener("click", function () { go(at - 1, true); });
+  $("next").addEventListener("click", function () { go(at + 1, true); });
+  var x0 = null, hero = $("hero");
+  hero.addEventListener("pointerdown", function (e) { x0 = e.clientX; });
+  hero.addEventListener("pointerup", function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 50) go((dx > 0) === RTL ? at + 1 : at - 1, true); /* the next slide comes from the side the text reads toward */
+  });
+  go(0, false);
+})();
+
+/* artwork view */
+var sheet = $("sheet"), cur = 0, inRoom = false, room = "living", roomPos = null, roomScale = 1, playing = false;
+function fill(i, quick) {
+  cur = (i + WORKS.length) % WORKS.length;
+  var w = WORKS[cur];
+  $("s-title").textContent = w.title;
+  $("s-latin").textContent = w.latin;
+  $("s-year").textContent = w.year;
+  $("s-tech").textContent = w.tech;
+  $("s-dims").textContent = w.dimsFull;
+  $("s-ed").textContent = w.edition;
+  $("s-price").textContent = w.price;
+  $("s-mail").href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("פנייה מהאתר — " + w.title);
+  $("s-desc").textContent = w.desc;
+  var st = $("s-story"); st.textContent = "";
+  if (w.story.length) {
+    if (w.storyTitle) { var h = document.createElement("h3"); h.textContent = w.storyTitle; st.appendChild(h); }
+    w.story.forEach(function (t) {
+      var p = document.createElement("p"); p.textContent = t;
+      if (!RTL && /[\u05d0-\u05ea]/.test(t) && !/[A-Za-z]/.test(t)) { p.lang = "he"; p.dir = "rtl"; } /* a verse quoted in Hebrew */
+      st.appendChild(p);
+    });
+  }
+  /* first the copy the browser already has (so the view can open at once), the sharp one after: see sharpen() */
+  var im = $("s-img");
+  im.removeAttribute("srcset"); im.removeAttribute("sizes");
+  im.src = quick || w.base + "-800.webp"; im.alt = w.alt;
+  $("lens").style.backgroundImage = "url(" + w.base + "-2000.webp)";
+  $("stage-img").src = w.base + "-800.webp";
+  roomPos = null; roomScale = 1; $("room-size").value = 100; placeArt();
+  zoomer.reset(); setVideo(false); $("play-video").hidden = !w.video;
+  syncWork();
+  $("sheet-text").scrollTop = 0; sheet.scrollTop = 0;
+}
+/* the buttons that depend on the cart and my collection, wherever they show */
+function syncWork() {
+  var w = WORKS[cur], inC = CART.indexOf(w.key) >= 0, fav = FAVS.indexOf(w.key) >= 0;
+  $("s-cart").textContent = w.status === "sold" ? T.sold : inC ? T.cartAdded : T.cartAdd;
+  $("s-cart").disabled = w.status === "sold";
+  $("s-fav").setAttribute("aria-pressed", String(fav));
+  $("s-fav").querySelector("span").textContent = fav ? T.favAdded : T.favAdd;
+}
+function setVideo(on) {
+  var v = $("s-video");
+  playing = on && !!WORKS[cur].video;
+  if (playing && inRoom) setRoomView(false);
+  $("hint-paint").hidden = playing || inRoom;
+  if (playing) { v.setAttribute("aria-label", WORKS[cur].alt); if (v.getAttribute("src") !== WORKS[cur].video) v.src = WORKS[cur].video; v.play().catch(function () {}); }
+  else v.pause();
+  v.hidden = !playing; $("zoom").hidden = playing;
+  $("play-video").textContent = playing ? T.stopVideo : T.playVideo;
+}
+function setRoomView(on) {
+  inRoom = on;
+  $("view-paint").hidden = on; $("hint-paint").hidden = on;
+  $("view-room").hidden = !on; $("rooms-pick").hidden = !on; $("room-note").hidden = !on;
+  zoomer.reset(); if (on) setVideo(false);
+  $("toggle-room").textContent = on ? "חזרה לציור" : "הדמיה על הקיר בבית";
+  if (on) placeArt();
+}
+function sharpen() {
+  var im = $("s-img");
+  im.sizes = "(max-width: 900px) 90vw, 50vw"; im.srcset = srcset(WORKS[cur]);
+}
+function scrollStory(toStory) {
+  if (toStory) { var s = $("s-story"); if (s.firstChild) s.scrollIntoView({ block: "start" }); }
+}
+
+/* motion: opening, the painting lifts off the page and settles into the view while the white page fades in and the
+   details follow line by line; closing, it glides back to its place on the page. Off for reduced motion. */
+var EASE = "cubic-bezier(.2, .75, .2, 1)", running = [], ghost = null, hiddenWall = null, closing = false, stepping = false;
+function wallImg(i) { return document.querySelector('.mat[data-open="' + i + '"] img'); }
+function shownRect(img) { /* where the painting itself is drawn (the mats letterbox it), or null if it is off screen */
+  if (!img || !img.complete || !img.naturalWidth) return null;
+  var r = img.getBoundingClientRect(), x = r.left, y = r.top, w = r.width, h = r.height;
+  if (getComputedStyle(img).objectFit === "contain") {
+    var ar = img.naturalWidth / img.naturalHeight;
+    if (w / h > ar) { x += (w - h * ar) / 2; w = h * ar; } else { y += (h - w / ar) / 2; h = w / ar; }
+  }
+  if (y + h < 0 || y > window.innerHeight || w < 4) return null;
+  return { left: x, top: y, width: w, height: h };
+}
+function anim(el, frames, opts) { var a = el.animate(frames, opts); running.push(a); return a; }
+function landed() { /* the flight is over: show the real image again and drop the flying copy */
+  $("s-img").style.visibility = "";
+  if (ghost) { ghost.remove(); ghost = null; }
+  if (hiddenWall) { hiddenWall.style.visibility = ""; hiddenWall = null; }
+}
+function settle() { running.forEach(function (a) { a.cancel(); }); running = []; landed(); sheet.classList.remove("is-opening"); closing = false; }
+function fly(src, from, to, dur) {
+  var big = from.width * from.height > to.width * to.height ? from : to; /* drawn at the larger size, so it stays sharp */
+  ghost = document.createElement("img"); ghost.className = "ghost"; ghost.alt = ""; ghost.src = src;
+  ghost.style.cssText = "left:" + big.left + "px;top:" + big.top + "px;width:" + big.width + "px;height:" + big.height + "px";
+  sheet.appendChild(ghost);
+  function at(r) { return "translate(" + (r.left - big.left) + "px," + (r.top - big.top) + "px) scale(" + r.width / big.width + "," + r.height / big.height + ")"; }
+  return anim(ghost, [{ transform: at(from) }, { transform: at(to) }], { duration: dur, easing: EASE, fill: "forwards" });
+}
+function ready(img) { /* once the image can be measured, but never wait long */
+  var dec = img.decode ? img.decode().catch(function () {}) : Promise.resolve();
+  return Promise.race([dec, new Promise(function (r) { setTimeout(r, 700); })]);
+}
+function fadeIn(el, delay, dur, lift) {
+  return anim(el, [{ opacity: 0, transform: lift ? "translateY(" + lift + "px)" : "none" }, { opacity: 1, transform: "none" }],
+              { duration: dur, delay: delay, easing: EASE, fill: "backwards" });
+}
+
+function openWork(i, toStory) {
+  settle();
+  if (!sheet.open) sheet._from = whoOpened();
+  var wall = wallImg(i), from = moving() ? shownRect(wall) : null;
+  fill(i, from ? wall.currentSrc : null); setRoomView(false);
+  if (!moving()) { sheet.showModal(); sharpen(); scrollStory(toStory); return; }
+  sheet.classList.add("is-opening");
+  sheet.showModal(); scrollStory(toStory);
+  var im = $("s-img");
+  ready(im).then(function () {
+    if (!sheet.open) return settle();
+    var D = from ? 830 : 620, main;
+    anim(sheet, [{ backgroundColor: "rgb(255 255 255 / 0)" }, { backgroundColor: "rgb(255 255 255 / 1)" }], { duration: D * .7, easing: "ease-out" });
+    fadeIn(sheet.querySelector(".sheet-head"), D * .45, 420);
+    fadeIn(sheet.querySelector(".mat-lg"), D * .2, 490);
+    fadeIn(sheet.querySelector(".media-bar"), D * .6, 420);
+    [].forEach.call($("sheet-text").children, function (el, k) { fadeIn(el, D * .35 + Math.min(k, 7) * 60, 600, 14); });
+    if (from) {
+      im.style.visibility = "hidden";
+      hiddenWall = wall; wall.style.visibility = "hidden";
+      main = fly(im.currentSrc, from, im.getBoundingClientRect(), D);
+    } else {
+      main = anim(im, [{ opacity: 0, transform: "scale(.94)" }, { opacity: 1, transform: "none" }], { duration: D, delay: 100, easing: EASE, fill: "backwards" });
+    }
+    sheet.classList.remove("is-opening");
+    main.finished.then(function () { landed(); sharpen(); }, function () {});
+  });
+}
+
+function closeSheet() {
+  if (!sheet.open || closing) return;
+  if (!moving()) { sheet.close(); return; }
+  settle(); closing = true;
+  var im = $("s-img"), wall = inRoom ? null : wallImg(cur), to = shownRect(wall), D = to ? 700 : 420, main;
+  var out = { duration: 230, easing: "ease-in", fill: "forwards" };
+  [sheet.querySelector(".sheet-head"), $("sheet-text"), sheet.querySelector(".media-bar")].forEach(function (el) {
+    anim(el, [{ opacity: 1 }, { opacity: 0 }], out);
+  });
+  if (to) {
+    var from = im.getBoundingClientRect();
+    anim(sheet.querySelector(".mat-lg"), [{ opacity: 1 }, { opacity: 0 }], { duration: 310, easing: "ease-in", fill: "forwards" });
+    im.style.visibility = "hidden";
+    hiddenWall = wall; wall.style.visibility = "hidden";
+    main = fly(im.currentSrc || im.src, from, to, D);
+  } else {
+    main = anim(sheet.querySelector(".mat-lg"), [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "scale(.96)" }], { duration: D, easing: "ease-in", fill: "forwards" });
+  }
+  anim(sheet, [{ backgroundColor: "rgb(255 255 255 / 1)" }, { backgroundColor: "rgb(255 255 255 / 0)" }], { duration: D * .8, delay: D * .15, easing: "ease-in-out", fill: "forwards" });
+  main.finished.then(function () { settle(); sheet.close(); }, function () {});
+}
+
+/* every change inside the view crossfades: the old content slips away, the new comes in (from the side, for
+   previous/next; settling from slightly small, for the room) once its image is ready */
+function swap(parts, change, dx) {
+  if (!moving()) { change(); return; }
+  if (stepping) return;
+  stepping = true;
+  var outs = parts.map(function (el) { return el.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 200, easing: "ease-in", fill: "forwards" }); });
+  Promise.all(outs.map(function (a) { return a.finished; })).then(change).then(function () {
+    var from = dx ? "translateX(" + dx + "px)" : "scale(.97)";
+    var ins = parts.map(function (el) { return el.animate([{ opacity: 0, transform: from }, { opacity: 1, transform: "none" }], { duration: 470, easing: EASE }); });
+    outs.forEach(function (a) { a.cancel(); });
+    return Promise.all(ins.map(function (a) { return a.finished; }));
+  }).then(function () { stepping = false; }, function () { stepping = false; });
+}
+function step(d) { /* the next painting arrives from the side the text reads toward: the left in Hebrew, the right in English */
+  var quickFor = function (k) { var w = wallImg((k + WORKS.length) % WORKS.length); return w && w.complete && w.naturalWidth ? w.currentSrc : null; };
+  swap([sheet.querySelector(".mat-lg"), $("sheet-text")], function () {
+    fill(cur + d, quickFor(cur + d)); sharpen();
+    return moving() ? ready($("s-img")) : null;
+  }, (d > 0 ? -18 : 18) * (RTL ? 1 : -1));
+}
+function toggleRoom() {
+  swap([sheet.querySelector(".mat-lg"), sheet.querySelector(".media-bar")], function () {
+    setRoomView(!inRoom);
+    return moving() ? ready(inRoom ? $("stage-room") : $("s-img")) : null;
+  });
+}
+
+document.querySelectorAll("[data-open]").forEach(function (b) {
+  b.addEventListener("click", function () { openWork(+b.dataset.open, b.hasAttribute("data-story")); });
+});
+$("close").addEventListener("click", closeSheet);
+sheet.addEventListener("cancel", function (e) { if (moving() && e.cancelable) { e.preventDefault(); closeSheet(); } }); /* Esc */
+sheet.addEventListener("close", settle);
+sheet.addEventListener("close", function () { /* back to the painting or link that opened the view */
+  var f = sheet._from; sheet._from = null;
+  if (f && f.isConnected && f.getClientRects().length) f.focus({ preventScroll: true });
+});
+$("s-prev").addEventListener("click", function () { step(-1); });
+$("s-next").addEventListener("click", function () { step(1); });
+$("toggle-room").addEventListener("click", toggleRoom);
+sheet.addEventListener("keydown", function (e) {
+  if (e.target.tagName === "INPUT") return;
+  if (e.key === "ArrowLeft") step(RTL ? 1 : -1);
+  if (e.key === "ArrowRight") step(RTL ? -1 : 1);
+  if (!inRoom && !playing) { /* + and − zoom the painting, 0 shows it whole */
+    if (e.key === "+" || e.key === "=") zoomer.by(1.45);
+    if (e.key === "-") zoomer.by(0.7);
+    if (e.key === "0") zoomer.reset(true);
+  }
+});
+$("play-video").addEventListener("click", function () { setVideo(!playing); });
+$("s-cart").addEventListener("click", function () { addToCart(WORKS[cur].key); });
+$("s-fav").addEventListener("click", function () { toggleFav(WORKS[cur].key, $("s-fav")); });
+$("s-cert").addEventListener("click", function () { openCert(cur); });
+$("s-share").addEventListener("click", function () { shareWork(cur); });
+$("s-inquire").addEventListener("click", function () { openInquiry(WORKS[cur].key); });
+
+/* zoom: double-click or double-tap, pinch, or + and −; drag to look around the enlarged painting */
+var zoomer = (function () {
+  var box = $("zoom"), img = $("s-img"), s = 1, tx = 0, ty = 0, pts = {}, pinch = null, drag = null, lastTap = 0, tapZoomAt = 0;
+  function apply(animate) {
+    img.style.transition = animate && moving() ? "transform .42s cubic-bezier(.2, .75, .2, 1)" : "none";
+    img.style.transform = s > 1 ? "translate(" + tx + "px, " + ty + "px) scale(" + s + ")" : "";
+    box.classList.toggle("zoomed", s > 1);
+  }
+  function clamp() {
+    var r = box.getBoundingClientRect(), mx = r.width * (s - 1) / 2, my = r.height * (s - 1) / 2;
+    tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+  }
+  function to(ns, cx, cy, animate) {
+    ns = Math.max(1, Math.min(4, ns));
+    var r = box.getBoundingClientRect(), x = cx - (r.left + r.width / 2), y = cy - (r.top + r.height / 2), k = ns / s;
+    tx = x - (x - tx) * k; ty = y - (y - ty) * k; s = ns;
+    if (s === 1) { tx = 0; ty = 0; }
+    clamp(); apply(animate);
+  }
+  function toggle(x, y) { to(s > 1.01 ? 1 : 2.5, x, y, true); }
+  box.addEventListener("dblclick", function (e) { if (Date.now() - tapZoomAt > 500) toggle(e.clientX, e.clientY); });
+  box.addEventListener("pointerdown", function (e) {
+    pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var ids = Object.keys(pts);
+    if (ids.length === 2) { var a = pts[ids[0]], b = pts[ids[1]]; pinch = { d: Math.hypot(a.x - b.x, a.y - b.y) || 1, s: s }; drag = null; }
+    else if (s > 1) { drag = { x: e.clientX, y: e.clientY, tx: tx, ty: ty }; try { box.setPointerCapture(e.pointerId); } catch (err) {} }
+    if (e.pointerType !== "mouse" && ids.length === 1) {
+      var now = Date.now();
+      if (now - lastTap < 320) { toggle(e.clientX, e.clientY); tapZoomAt = now; lastTap = 0; } else lastTap = now;
+    }
+  });
+  box.addEventListener("pointermove", function (e) {
+    if (!pts[e.pointerId]) return;
+    pts[e.pointerId] = { x: e.clientX, y: e.clientY };
+    var ids = Object.keys(pts);
+    if (pinch && ids.length === 2) { var a = pts[ids[0]], b = pts[ids[1]]; to(pinch.s * Math.hypot(a.x - b.x, a.y - b.y) / pinch.d, (a.x + b.x) / 2, (a.y + b.y) / 2, false); }
+    else if (drag) { tx = drag.tx + e.clientX - drag.x; ty = drag.ty + e.clientY - drag.y; clamp(); apply(false); }
+  });
+  function up(e) { delete pts[e.pointerId]; if (Object.keys(pts).length < 2) pinch = null; drag = null; }
+  box.addEventListener("pointerup", up); box.addEventListener("pointercancel", up);
+  return {
+    reset: function (animate) { s = 1; tx = 0; ty = 0; pts = {}; pinch = drag = null; apply(animate); },
+    by: function (f) { var r = box.getBoundingClientRect(); to(s * f, r.left + r.width / 2, r.top + r.height / 2, true); }
+  };
+})();
+
+/* magnifier: the brushwork at full resolution */
+(function () {
+  var zoom = $("zoom"), lens = $("lens"), img = $("s-img"), R = 110;
+  zoom.addEventListener("pointermove", function (e) {
+    if (e.pointerType !== "mouse") return;
+    var r = img.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    if (x < 0 || y < 0 || x > r.width || y > r.height) { lens.classList.remove("on"); return; }
+    var z = Math.max(2, 2000 / r.width);
+    lens.classList.add("on");
+    lens.style.left = (x - R) + "px"; lens.style.top = (y - R) + "px";
+    lens.style.backgroundSize = (r.width * z) + "px " + (r.height * z) + "px";
+    lens.style.backgroundPosition = (-(x * z - R)) + "px " + (-(y * z - R)) + "px";
+  });
+  zoom.addEventListener("pointerleave", function () { lens.classList.remove("on"); });
+})();
+
+/* the painting on a wall at home, at approximate scale */
+function placeArt() {
+  var r = ROOMS[room], w = WORKS[cur], p = roomPos || { x: r.cx, y: r.cy }, art = $("stage-art");
+  art.style.width = (w.w * r.k * roomScale) + "%";
+  art.style.left = p.x + "%"; art.style.top = p.y + "%";
+}
+function useRoom(key, again) {
+  if (key === room && !again) return;
+  swap([$("stage")], function () {
+    document.querySelectorAll("[data-room]").forEach(function (o) { o.setAttribute("aria-pressed", String(o.dataset.room === key)); });
+    room = key; roomPos = null;
+    var r = ROOMS[room], im = $("stage-room");
+    im.src = r.src; im.width = r.w; im.height = r.h; im.alt = r.alt;
+    $("stage").style.setProperty("--room-ar", r.w / r.h);
+    placeArt();
+    return moving() ? ready(im) : null;
+  });
+}
+document.querySelectorAll("[data-room]").forEach(function (b) {
+  b.addEventListener("click", function () { useRoom(b.dataset.room); });
+});
+/* a photo of the visitor's own wall: read on the device only, never sent anywhere */
+$("room-file").addEventListener("change", function (e) {
+  var f = e.target.files && e.target.files[0];
+  if (!f) return;
+  var url = URL.createObjectURL(f), probe = new Image();
+  probe.onload = function () {
+    ROOMS.own = { src: url, w: probe.naturalWidth, h: probe.naturalHeight, cx: 50, cy: 42, k: 0.3, alt: T.ownAlt };
+    document.querySelector('[data-room="own"]').hidden = false;
+    useRoom("own", true);
+  };
+  probe.src = url;
+});
+$("room-size").addEventListener("input", function () { roomScale = this.value / 100; placeArt(); });
+(function () {
+  var art = $("stage-art"), stage = $("stage"), drag = null;
+  art.addEventListener("pointerdown", function (e) {
+    var r = ROOMS[room], p = roomPos || { x: r.cx, y: r.cy };
+    drag = { x: e.clientX, y: e.clientY, px: p.x, py: p.y };
+    art.setPointerCapture(e.pointerId);
+  });
+  art.addEventListener("pointermove", function (e) {
+    if (!drag) return;
+    var b = stage.getBoundingClientRect();
+    roomPos = {
+      x: Math.max(5, Math.min(95, drag.px + (e.clientX - drag.x) / b.width * 100)),
+      y: Math.max(5, Math.min(95, drag.py + (e.clientY - drag.y) / b.height * 100))
+    };
+    placeArt();
+  });
+  art.addEventListener("pointerup", function () { drag = null; });
+  art.addEventListener("pointercancel", function () { drag = null; });
+})();
+
+/* collectors list: sent to the studio as a ready WhatsApp message */
+$("list-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var n = $("lf-name").value.trim(), c = $("lf-contact").value.trim(), ok = $("lf-ok").checked, m = $("lf-msg");
+  m.className = "form-msg";
+  var say = function (t) { m.textContent = t; if (moving()) m.animate([{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 420, easing: EASE }); };
+  /* the fields still missing are marked, and the first of them takes the focus */
+  var missing = [[!n, "lf-name"], [!c, "lf-contact"], [!ok, "lf-ok"]].filter(function (f) {
+    if (f[0]) $(f[1]).setAttribute("aria-invalid", "true"); else $(f[1]).removeAttribute("aria-invalid");
+    return f[0];
+  });
+  if (missing.length) { m.className = "form-msg err"; say("נא למלא שם, טלפון או דוא״ל, ולאשר קבלת עדכונים."); $(missing[0][1]).focus(); return; }
+  window.open(wa("שלום טובי, אשמח להצטרף לרשימת האספנים.\nשם: " + n + "\nליצירת קשר: " + c), "_blank", "noopener");
+  say("ההודעה נפתחה בוואטסאפ. לחצו ״שלח״ כדי להשלים את ההצטרפות.");
+});
+
+/* accessibility menu: text size and four settings, remembered on this device for both languages */
+(function () {
+  var btn = $("a11y-btn"), panel = $("a11y-panel"), KEY = "tk-a11y", SIZES = [1, 1.125, 1.25, 1.375, 1.5];
+  var s = {}; try { s = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} }
+  function show() {
+    var size = s.size || 1, i = SIZES.indexOf(size);
+    root.style.fontSize = size > 1 ? size * 100 + "%" : "";
+    $("a11y-size").textContent = Math.round(size * 100) + "%";
+    $("a11y-minus").disabled = i <= 0; $("a11y-plus").disabled = i >= SIZES.length - 1;
+    panel.querySelectorAll("[data-a11y]").forEach(function (b) {
+      var k = b.dataset.a11y; root.classList.toggle("a11y-" + k, !!s[k]); b.setAttribute("aria-pressed", String(!!s[k]));
+    });
+  }
+  function resize(d) { var i = SIZES.indexOf(s.size || 1); s.size = SIZES[Math.max(0, Math.min(SIZES.length - 1, i + d))]; save(); show(); }
+  function open(on) {
+    panel.hidden = !on; btn.setAttribute("aria-expanded", String(on));
+    if (on && moving()) panel.animate([{ opacity: 0, transform: "translateY(-6px)" }, { opacity: 1, transform: "none" }], { duration: 290, easing: EASE });
+  }
+  btn.addEventListener("click", function () { open(panel.hidden); });
+  $("a11y-plus").addEventListener("click", function () { resize(1); });
+  $("a11y-minus").addEventListener("click", function () { resize(-1); });
+  panel.querySelectorAll("[data-a11y]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var k = b.dataset.a11y; s[k] = !s[k]; save(); show();
+      if (k === "still" && s[k]) document.dispatchEvent(new Event("a11y-still"));
+    });
+  });
+  $("a11y-reset").addEventListener("click", function () { s = {}; save(); show(); });
+  panel.addEventListener("keydown", function (e) { if (e.key === "Escape") { open(false); btn.focus(); } });
+  document.addEventListener("click", function (e) { if (!panel.hidden && !e.target.closest(".hdr-tools")) open(false); });
+  show();
+
+  /* the accessibility statement */
+  var st = $("statement"), opener = null;
+  document.querySelectorAll("[data-statement]").forEach(function (b) {
+    b.addEventListener("click", function () { opener = b; showDlg(st); });
+  });
+  /* focus goes back to whatever opened it; if that was inside the menu and the menu has closed, to the menu button */
+  st.addEventListener("close", function () { if (opener && !opener.getClientRects().length) btn.focus(); });
+})();
+
+/* the cart: each work is unique, so it is in the cart or it is not; the purchase is completed with the studio on WhatsApp */
+function syncCounts() {
+  $("cart-count").textContent = CART.length || "";
+  $("fav-count").textContent = FAVS.length || "";
+  $("cart-open").setAttribute("aria-label", T.cartAria + (CART.length ? ", " + CART.length : ""));
+  $("fav-open").setAttribute("aria-label", T.favAria + (FAVS.length ? ", " + FAVS.length : ""));
+  document.querySelectorAll("[data-fav]").forEach(function (b) { b.setAttribute("aria-pressed", String(FAVS.indexOf(b.dataset.fav) >= 0)); });
+  if (sheet.open) syncWork();
+  if ($("tour").open) syncTour();
+}
+function pulse(el) { if (moving() && el) el.animate([{ transform: "scale(1)" }, { transform: "scale(1.18)" }, { transform: "scale(1)" }], { duration: 420, easing: EASE }); }
+function addToCart(k) {
+  var added = CART.indexOf(k) < 0;
+  if (added) { CART.push(k); keep("tovi-cart", CART); pulse($("cart-count")); }
+  syncCounts(); renderCart(); showDlg($("cart"));
+  if (added) announce(T.addedCart + WORKS[byKey(k)].title);
+}
+function toggleFav(k, el) {
+  var i = FAVS.indexOf(k), w = WORKS[byKey(k)];
+  if (i < 0) { FAVS.push(k); announce(T.addedFav + w.title); pulse(el && el.querySelector(".ico")); }
+  else { FAVS.splice(i, 1); announce(T.removedFav + w.title); }
+  keep("tovi-favs", FAVS); syncCounts();
+}
+function itemList(list, ul, rmText) {
+  ul.textContent = "";
+  list.forEach(function (k) {
+    var w = WORKS[byKey(k)], li = document.createElement("li");
+    li.className = "item";
+    li.innerHTML = '<button class="thumb" type="button"><img alt="" src=""></button><div><h3></h3><p></p><button class="rm" type="button"></button></div>';
+    var th = li.querySelector(".thumb");
+    th.setAttribute("aria-label", T.details + w.title); th.dataset.go = k;
+    li.querySelector("img").src = w.base + "-480.webp";
+    li.querySelector("h3").textContent = w.title;
+    li.querySelector("p").textContent = w.price;
+    var rm = li.querySelector(".rm"); rm.textContent = rmText; rm.dataset.rm = k;
+    ul.appendChild(li);
+  });
+}
+function renderCart() {
+  itemList(CART, $("cart-items"), T.cartRemove);
+  $("cart-empty").hidden = CART.length > 0; $("cart-foot").hidden = !CART.length;
+  $("cart-sum").textContent = money(CART.reduce(function (a, k) { return a + priceNum(WORKS[byKey(k)]); }, 0));
+}
+function renderFavs() {
+  itemList(FAVS, $("fav-items"), T.favRemove);
+  $("fav-empty").hidden = FAVS.length > 0; $("fav-foot").hidden = !FAVS.length;
+}
+/* from a panel's list to the work itself */
+function goTo(k, from) {
+  hideDlg(from);
+  if ($("tour").open) hideDlg($("tour"));
+  if (sheet.open) { fill(byKey(k)); sharpen(); } else openWork(byKey(k));
+}
+$("cart-items").addEventListener("click", function (e) {
+  var rm = e.target.closest("[data-rm]"), go = e.target.closest("[data-go]");
+  if (rm) {
+    var k = rm.dataset.rm; CART.splice(CART.indexOf(k), 1); keep("tovi-cart", CART);
+    announce(T.removedCart + WORKS[byKey(k)].title); syncCounts(); renderCart();
+    (document.querySelector("#cart-items .rm") || $("cart").querySelector("[data-close]")).focus();
+  } else if (go) goTo(go.dataset.go, $("cart"));
+});
+$("fav-items").addEventListener("click", function (e) {
+  var rm = e.target.closest("[data-rm]"), go = e.target.closest("[data-go]");
+  if (rm) { toggleFav(rm.dataset.rm); renderFavs(); (document.querySelector("#fav-items .rm") || $("favs").querySelector("[data-close]")).focus(); }
+  else if (go) goTo(go.dataset.go, $("favs"));
+});
+function listText(head, list) {
+  return head + "\n" + list.map(function (k, i) {
+    var w = WORKS[byKey(k)];
+    return (i + 1) + ". " + w.title + " (" + w.dimsFull + ") — " + w.price + "\n" + w.url;
+  }).join("\n");
+}
+$("cart-open").addEventListener("click", function () { renderCart(); showDlg($("cart")); });
+$("fav-open").addEventListener("click", function () { renderFavs(); showDlg($("favs")); });
+$("cart-checkout").addEventListener("click", function () {
+  var sum = CART.reduce(function (a, k) { return a + priceNum(WORKS[byKey(k)]); }, 0);
+  window.open(wa(listText(T.buy, CART) + "\n" + T.total + ": " + money(sum)), "_blank", "noopener");
+});
+$("fav-send").addEventListener("click", function () { window.open(wa(listText(T.favList, FAVS)), "_blank", "noopener"); });
+$("fav-share").addEventListener("click", function () { shareText("TOVI KATZ", listText(T.favList, FAVS)); });
+document.querySelectorAll("[data-fav]").forEach(function (b) { b.addEventListener("click", function () { toggleFav(b.dataset.fav, b); }); });
+
+/* sharing: the device's own share sheet where there is one, WhatsApp otherwise */
+function shareText(title, text, url) {
+  if (navigator.share) navigator.share(url ? { title: title, text: text, url: url } : { title: title, text: text }).catch(function () {});
+  else window.open("https://wa.me/?text=" + encodeURIComponent(text + (url ? "\n" + url : "")), "_blank", "noopener");
+}
+function shareWork(i) { var w = WORKS[i]; shareText(w.title + " — TOVI KATZ", T.shareWork + w.title + " (" + w.dimsFull + ")", w.url); }
+$("share-site").addEventListener("click", function () { shareText("TOVI KATZ", T.shareSite, location.href.split("#")[0]); });
+
+/* certificate of authenticity, with a code that opens the work on the site */
+function openCert(i) {
+  var w = WORKS[i];
+  $("cert-img").src = w.base + "-480.webp"; $("cert-img").alt = w.alt;
+  $("cert-title").textContent = w.title;
+  $("cert-meta").textContent = "";
+  [w.tech, w.dimsFull, T.unique, T.reg + ": " + w.reg].forEach(function (line, n) {
+    if (n) $("cert-meta").appendChild(document.createElement("br"));
+    var s = document.createElement("span"); s.textContent = line; if (n === 3) s.dir = "auto";
+    $("cert-meta").appendChild(s);
+  });
+  var q = $("cert-qr");
+  q.setAttribute("viewBox", "0 0 " + w.qr[0] + " " + w.qr[0]);
+  q.innerHTML = '<rect width="100%" height="100%" fill="#fff"/><path fill="#222"/>';
+  q.querySelector("path").setAttribute("d", w.qr[1]);
+  showDlg($("cert"));
+}
+
+/* private viewing: a personal inquiry, sent as a ready WhatsApp message or email */
+(function () {
+  var sel = $("f-work"), form = $("inq-form"), sentBox = $("inq-sent");
+  WORKS.forEach(function (w) { var o = document.createElement("option"); o.value = w.key; o.textContent = w.title; sel.appendChild(o); });
+  window.openInquiry = function (k) {
+    form.hidden = false; sentBox.hidden = true; $("f-msg").textContent = "";
+    ["f-name", "f-contact"].forEach(function (id) { $(id).removeAttribute("aria-invalid"); });
+    sel.value = k || "";
+    showDlg($("inquiry"));
+  };
+  document.querySelectorAll("[data-inquire]").forEach(function (b) { b.addEventListener("click", function () { openInquiry(b.dataset.inquire); }); });
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var n = $("f-name").value.trim(), c = $("f-contact").value.trim(), notes = $("f-notes").value.trim(), k = sel.value;
+    var missing = [[!n, "f-name"], [!c, "f-contact"]].filter(function (f) {
+      if (f[0]) $(f[1]).setAttribute("aria-invalid", "true"); else $(f[1]).removeAttribute("aria-invalid");
+      return f[0];
+    });
+    if (missing.length) { $("f-msg").className = "form-msg err"; $("f-msg").textContent = T.fError; $(missing[0][1]).focus(); return; }
+    var title = k ? WORKS[byKey(k)].title : "";
+    var text = [fmt(T.inqHello, { n: n }), k ? fmt(T.inqWork, { t: title }) : T.inqGeneral, fmt(T.inqContact, { c: c })]
+      .concat(notes ? [fmt(T.inqNotes, { n: notes })] : []).join("\n");
+    $("sent-wa").href = wa(text);
+    $("sent-mail").href = "mailto:" + MAIL + "?subject=" + encodeURIComponent("פנייה מהאתר — " + (title || T.viewing)) + "&body=" + encodeURIComponent(text);
+    $("sent-text").textContent = fmt(T.sentText, { n: n });
+    form.hidden = true; sentBox.hidden = false; $("sent-h").focus();
+  });
+})();
+
+/* the guided tour: the works one by one, each with its story */
+var tourAt = 0;
+function syncTour() {
+  var w = WORKS[tourAt], inC = CART.indexOf(w.key) >= 0, fav = FAVS.indexOf(w.key) >= 0;
+  $("tour-cart").textContent = w.status === "sold" ? T.sold : inC ? T.cartAdded : T.cartAdd;
+  $("tour-cart").disabled = w.status === "sold";
+  $("tour-fav").setAttribute("aria-pressed", String(fav));
+  $("tour-fav").querySelector("span").textContent = fav ? T.favAdded : T.favAdd;
+}
+function fillTour(i) {
+  tourAt = (i + WORKS.length) % WORKS.length;
+  var w = WORKS[tourAt], img = $("tour-img"), v = $("tour-video");
+  $("tour-of").textContent = fmt(T.tourOf, { a: tourAt + 1, b: WORKS.length });
+  $("tour-title").textContent = w.title;
+  $("tour-meta").textContent = [w.tech, w.dimsFull, w.price].join(", ");
+  var st = $("tour-story"); st.textContent = "";
+  if (w.storyTitle) { var h = document.createElement("h3"); h.textContent = w.storyTitle; st.appendChild(h); }
+  (w.story.length ? w.story : [w.desc]).forEach(function (t) {
+    var p = document.createElement("p"); p.textContent = t;
+    if (!RTL && /[\u05d0-\u05ea]/.test(t) && !/[A-Za-z]/.test(t)) { p.lang = "he"; p.dir = "rtl"; }
+    st.appendChild(p);
+  });
+  img.src = w.base + "-1200.webp"; img.alt = w.alt;
+  v.setAttribute("aria-label", w.alt); tourVideo(false); $("tour-play").hidden = !w.video;
+  $("tour-text").scrollTop = 0; $("tour").scrollTop = 0;
+  syncTour();
+}
+/* the film of a work plays only when asked for, as in the artwork view */
+function tourVideo(on) {
+  var w = WORKS[tourAt], v = $("tour-video"), b = $("tour-play");
+  on = on && !!w.video;
+  if (on) { if (v.getAttribute("src") !== w.video) v.src = w.video; v.play().catch(function () {}); }
+  else v.pause();
+  v.hidden = !on; $("tour-img").hidden = on;
+  b.querySelector("span").textContent = on ? T.stopVideo : T.playVideo;
+  b.querySelector("use").setAttribute("href", on ? "#i-pause" : "#i-play");
+}
+$("tour-play").addEventListener("click", function () { tourVideo($("tour-video").hidden); });
+function tourStep(d) {
+  swap([$("tour-mat"), $("tour-text")], function () { fillTour(tourAt + d); return moving() ? ready($("tour-img")) : null; },
+       (d > 0 ? -18 : 18) * (RTL ? 1 : -1));
+}
+document.querySelectorAll("[data-tour]").forEach(function (b) { b.addEventListener("click", function () { fillTour(0); showDlg($("tour")); }); });
+$("tour-prev").addEventListener("click", function () { tourStep(-1); });
+$("tour-next").addEventListener("click", function () { tourStep(1); });
+$("tour-cart").addEventListener("click", function () { addToCart(WORKS[tourAt].key); });
+$("tour-fav").addEventListener("click", function () { toggleFav(WORKS[tourAt].key, $("tour-fav")); });
+$("tour-open").addEventListener("click", function () { var i = tourAt; hideDlg($("tour")); openWork(i); });
+$("tour").addEventListener("keydown", function (e) {
+  if (e.key === "ArrowLeft") tourStep(RTL ? 1 : -1);
+  if (e.key === "ArrowRight") tourStep(RTL ? -1 : 1);
+});
+$("tour").addEventListener("close", function () { $("tour-video").pause(); });
+
+/* filters: all works, those available, those in private collections */
+document.querySelectorAll("[data-filter]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var f = b.dataset.filter, shown = 0;
+    document.querySelectorAll("[data-filter]").forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+    document.querySelectorAll(".art").forEach(function (a) { var on = f === "all" || a.dataset.status === f; a.hidden = !on; if (on) shown++; });
+    document.querySelectorAll(".row").forEach(function (r) { r.hidden = !r.querySelector(".art:not([hidden])"); });
+    document.querySelectorAll("section.works").forEach(function (s) { if (s.id !== "works") s.hidden = !s.querySelector(".art:not([hidden])"); });
+    $("works-empty").hidden = shown > 0;
+    announce(fmt(T.filtered, { n: shown }));
+  });
+});
+
+/* back to the top, once the page has been scrolled a good way */
+(function () {
+  var b = $("top-float");
+  function show() { b.classList.toggle("off", window.scrollY < window.innerHeight * 1.2); }
+  window.addEventListener("scroll", show, { passive: true }); show();
+  b.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: moving() ? "smooth" : "auto" });
+    document.querySelector(".mark").focus({ preventScroll: true });
+  });
+})();
+syncCounts();
+
+/* a link to one work (#work=key, as the certificates' codes and shared links carry) opens it */
+(function () {
+  var m = location.hash.match(/work=([A-Za-z0-9]+)/), i = m ? byKey(m[1]) : -1;
+  if (i >= 0) setTimeout(function () { openWork(i); }, 200);
+})();
+</script>
+</body>
+</html>
